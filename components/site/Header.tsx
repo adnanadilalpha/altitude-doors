@@ -81,7 +81,7 @@ export function Header() {
           </a>
           <Link
             href="/#quote"
-            className="inline-flex min-h-10 items-center bg-sky px-4 py-2.5 text-[12px] font-semibold tracking-widest text-slate-deep uppercase transition-colors hover:bg-sky-bright sm:px-5"
+            className="hidden min-h-10 items-center bg-sky px-5 py-2.5 text-[12px] font-semibold tracking-widest text-slate-deep uppercase transition-colors hover:bg-sky-bright md:inline-flex"
           >
             Get My Quote
           </Link>

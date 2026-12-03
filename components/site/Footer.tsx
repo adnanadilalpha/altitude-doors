@@ -101,7 +101,7 @@ export function Footer() {
       </div>
 
       <p
-        className="pointer-events-none -mb-[4vw] select-none px-3 text-center font-heading text-[23vw] leading-[0.72] font-semibold tracking-tighter text-white/8"
+        className="pointer-events-none mb-[-4vw] select-none px-3 text-center font-heading text-[23vw] leading-[0.72] font-semibold tracking-tighter text-white/8"
         aria-hidden
       >
         ALTITUDE

@@ -46,7 +46,7 @@ export function Hero() {
           <div className="flex flex-col gap-5 sm:flex-row sm:items-center lg:col-span-5 lg:justify-end">
             <Link
               href="#quote"
-              className="inline-flex min-h-12 w-fit items-center bg-sky px-7 py-3.5 text-[13px] font-semibold tracking-widest text-slate-deep uppercase transition-colors hover:bg-sky-bright"
+              className="hidden min-h-12 w-fit items-center bg-sky px-7 py-3.5 text-[13px] font-semibold tracking-widest text-slate-deep uppercase transition-colors hover:bg-sky-bright md:inline-flex"
             >
               Get My Quote
             </Link>

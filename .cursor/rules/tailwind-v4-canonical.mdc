@@ -1,0 +1,26 @@
+---
+description: Always use Tailwind v4 canonical class names; no arbitrary values when a scale utility exists
+globs: "**/*.{tsx,ts,jsx,js,css}"
+alwaysApply: true
+---
+
+# Tailwind v4 — canonical classes only
+
+Before finishing any UI edit, resolve IntelliSense `suggestCanonicalClasses` hints. Prefer theme/scale utilities over arbitrary values.
+
+## Hard conversions (do not reintroduce)
+
+Do not use arbitrary tracking like 0.1em / 0.08em / 0.06em — use `tracking-widest`.
+Do not use arbitrary negative tracking like -0.05em — use `tracking-tighter`.
+Do not use `top-[6.75rem]` — use `top-27`.
+Do not use `bg-gradient-to-*` — use `bg-linear-to-*`.
+Do not use `h-[100dvh]` — use `h-dvh`.
+Do not use `z-[1]` — use `z-1`.
+Do not use `max-w-[1180px]` — use `max-w-295`.
+Do not use arbitrary font-family utilities with CSS variables — use `font-heading` or `font-sans`.
+
+CTA and uppercase labels: use `tracking-widest` (not custom em values).
+
+If IntelliSense flags a class, fix it in the same turn—do not leave arbitrary forms that already have a scale equivalent.
+
+Important: never put raw Tailwind arbitrary-class examples containing `*` inside repo files Tailwind scans (including this rules folder unless excluded via `@source not`).

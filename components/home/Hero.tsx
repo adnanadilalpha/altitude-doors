@@ -39,7 +39,7 @@ export function Hero() {
             </p>
             <p className="mt-4 max-w-md text-base leading-relaxed text-white/75 sm:text-lg">
               Frame, slab, trim, finish, hardware, and glass engineered
-              together. Lifetime warranty on frames. Quote in 24 hours.
+              together. Lifetime warranty on frames. We respond in 24 hours.
             </p>
           </div>
 
@@ -87,7 +87,7 @@ export function Hero() {
               Response
             </dt>
             <dd className="mt-1 font-heading text-xl font-semibold tracking-tight text-white">
-              Quote in 24 hours
+              Respond in 24 hours
             </dd>
           </div>
         </dl>

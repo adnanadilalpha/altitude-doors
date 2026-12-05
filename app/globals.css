@@ -110,6 +110,10 @@
   }
 }
 
+html[data-nav-open] [data-mobile-cta] {
+  display: none;
+}
+
 @keyframes reveal-up {
   from {
     opacity: 0;

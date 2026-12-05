@@ -16,9 +16,16 @@ export async function POST(request: Request) {
     const audience = String(form.get("audience") || "").trim();
     const message = String(form.get("message") || "").trim();
 
-    if (!name || !email || !message) {
+    if (!name || !email) {
       return NextResponse.json(
         { ok: false, error: "Please complete name and email." },
+        { status: 400 },
+      );
+    }
+
+    if (!message) {
+      return NextResponse.json(
+        { ok: false, error: "Please add a short message." },
         { status: 400 },
       );
     }
@@ -80,6 +87,12 @@ export async function POST(request: Request) {
           { status: 502 },
         );
       }
+    } else if (process.env.NODE_ENV === "production") {
+      console.error("[quote] RESEND_API_KEY is not configured");
+      return NextResponse.json(
+        { ok: false, error: "Unable to send your request right now." },
+        { status: 503 },
+      );
     } else {
       console.info("[quote]", payload);
     }

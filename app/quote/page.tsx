@@ -6,18 +6,24 @@ import { site } from "@/content/site";
 export const metadata: Metadata = {
   title: "Request a Quote",
   description:
-    "Tell us about your project and receive a detailed Altitude Doors quote within 24 business hours. Residential and contractor inquiries welcome.",
+    "Tell us about your project and we’ll respond within 24 business hours to discuss your quote. Residential and contractor inquiries welcome.",
   alternates: {
     canonical: "/quote",
+  },
+  openGraph: {
+    title: "Request a Quote | Altitude Doors",
+    description:
+      "Tell us about your project and we’ll respond within 24 business hours.",
+    url: "/quote",
   },
 };
 
 export default function QuotePage() {
   return (
-    <div className="bg-paper">
+    <div className="bg-paper pt-16 sm:pt-18">
       <section className="bg-slate text-white">
         <div className="mx-auto max-w-295 px-5 py-14 sm:px-8 sm:py-16">
-          <p className="font-heading text-sm font-semibold tracking-[0.24em] text-sky uppercase">
+          <p className="text-[11px] font-semibold tracking-widest text-sky uppercase">
             24-hour response
           </p>
           <h1 className="mt-3 font-heading text-4xl font-semibold tracking-tight sm:text-5xl">
@@ -25,9 +31,14 @@ export default function QuotePage() {
           </h1>
           <p className="mt-4 max-w-xl text-base text-white/75 sm:text-lg">
             Tell us about your project and we will put together a detailed
-            quote. Prefer to talk? Call{" "}
-            <a href={site.phoneHref} className="text-sky hover:underline">
-              {site.phone}
+            quote. Prefer to talk?{" "}
+            <a
+              href={site.bookCallHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-sky hover:underline"
+            >
+              Book a Call
             </a>
             .
           </p>
@@ -41,7 +52,7 @@ export default function QuotePage() {
             What to expect
           </h2>
           <ul className="mt-5 space-y-4 text-sm leading-relaxed text-muted">
-            <li>Detailed quote within 24 business hours</li>
+            <li>Response within 24 business hours to discuss your quote</li>
             <li>Lifetime warranty on frames</li>
             <li>Nationwide shipping from Pueblo, Colorado</li>
             <li>Homeowner and contractor projects welcome</li>

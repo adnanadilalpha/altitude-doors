@@ -15,6 +15,25 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  async redirects() {
+    return [
+      {
+        source: "/why-fiberglass",
+        destination: "/about",
+        permanent: true,
+      },
+      {
+        source: "/why-fiberglass/",
+        destination: "/about",
+        permanent: true,
+      },
+      {
+        source: "/slabs/:slug",
+        destination: "/slabs?slab=:slug",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

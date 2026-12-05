@@ -4,14 +4,15 @@ import { site } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Thank You",
+  description: "Your Altitude Doors quote request was received.",
   robots: { index: false, follow: false },
 };
 
 export default function ThankYouPage() {
   return (
-    <section className="bg-paper">
+    <section className="bg-paper pt-16 sm:pt-18">
       <div className="mx-auto max-w-3xl px-5 py-24 text-center sm:px-8">
-        <p className="font-heading text-sm font-semibold tracking-[0.24em] text-sky-deep uppercase">
+        <p className="text-[11px] font-semibold tracking-widest text-sky-deep uppercase">
           Quote received
         </p>
         <h1 className="mt-4 font-heading text-4xl font-semibold tracking-tight text-slate-deep sm:text-5xl">

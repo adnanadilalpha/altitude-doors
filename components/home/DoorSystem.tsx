@@ -20,7 +20,11 @@ const comparison = [
   },
   {
     material: "Altitude Fiberglass",
-    points: ["Won’t warp or dent", "Lifetime frame warranty", "500× less conductive"],
+    points: [
+      "Won’t warp or dent",
+      "Lifetime frame warranty",
+      "500× less conductive than aluminum",
+    ],
     featured: true,
   },
 ] as const;
@@ -129,7 +133,7 @@ export function DoorSystem() {
 
         <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-3">
           <Link
-            href="/why-fiberglass"
+            href="/about"
             className="group text-[13px] font-semibold tracking-widest text-slate-deep uppercase"
           >
             Why fiberglass wins

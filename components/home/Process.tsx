@@ -3,7 +3,7 @@ import { site } from "@/content/site";
 
 const steps = [
   { index: "01", title: "Send the basics", body: "Name and email. Notes if you have them." },
-  { index: "02", title: "Get a real number", body: "Detailed quote within 24 business hours." },
+  { index: "02", title: "We respond fast", body: "We reply within 24 business hours to discuss your quote." },
   { index: "03", title: "Install for life", body: "Matched system. Lifetime frame warranty." },
 ] as const;
 
@@ -11,7 +11,7 @@ export function Process() {
   return (
     <section
       id="quote"
-      className="relative scroll-mt-16 overflow-hidden bg-slate-deep text-white"
+      className="relative scroll-mt-16 overflow-hidden bg-slate-deep text-white sm:scroll-mt-18"
     >
       <div
         className="pointer-events-none absolute inset-0 opacity-60"
@@ -32,8 +32,8 @@ export function Process() {
             <span className="block text-sky">Our number.</span>
           </h2>
           <p className="mt-6 max-w-md text-lg leading-relaxed text-white/65">
-            One short form for homeowners and contractors. A detailed quote
-            back within 24 business hours—no runaround.
+            One short form for homeowners and contractors. We respond within
+            24 business hours to discuss your quote—no runaround.
           </p>
 
           <ol className="mt-12 border-t border-white/15">
@@ -58,10 +58,12 @@ export function Process() {
           <p className="mt-8 text-sm text-white/55">
             Rather talk it through?{" "}
             <a
-              href={site.phoneHref}
+              href={site.bookCallHref}
+              target="_blank"
+              rel="noopener noreferrer"
               className="font-semibold text-white underline decoration-sky decoration-2 underline-offset-4 transition-colors hover:text-sky"
             >
-              {site.phone}
+              Book a Call
             </a>
           </p>
         </div>

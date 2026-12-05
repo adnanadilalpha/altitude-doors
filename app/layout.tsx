@@ -63,6 +63,14 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  icons: {
+    icon: [
+      { url: "/brand/favicon-32.png", sizes: "32x32", type: "image/png" },
+      { url: "/brand/favicon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/brand/favicon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: [{ url: "/brand/apple-touch-icon.png", sizes: "180x180" }],
+  },
   alternates: {
     canonical: "/",
   },
@@ -78,6 +86,7 @@ const jsonLd = {
   image: `${site.url}/brand/logo-light.png`,
   description:
     "Manufacturer of complete fiberglass entry door systems—frame, slab, trim, TruCoat finish, hardware, and glass.",
+  logo: `${site.url}/brand/logo-light.png`,
   address: {
     "@type": "PostalAddress",
     addressLocality: site.location.city,
@@ -85,7 +94,12 @@ const jsonLd = {
     addressCountry: site.location.country,
   },
   areaServed: "United States",
-  openingHours: "Mo-Fr 09:00-16:00",
+  openingHoursSpecification: {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    opens: "09:00",
+    closes: "16:00",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -99,8 +113,16 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
+        <a
+          href="#main"
+          className="sr-only focus:fixed focus:top-4 focus:left-4 focus:z-100 focus:inline-flex focus:h-auto focus:w-auto focus:overflow-visible focus:bg-sky focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:tracking-widest focus:text-slate-deep focus:uppercase focus:whitespace-nowrap"
+        >
+          Skip to content
+        </a>
         <Header />
-        <main className="flex-1 pb-20 md:pb-0">{children}</main>
+        <main id="main" className="flex-1">
+          {children}
+        </main>
         <Footer />
         <MobileCtaBar />
       </body>

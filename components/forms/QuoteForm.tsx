@@ -45,7 +45,7 @@ export function QuoteForm() {
   return (
     <form
       onSubmit={onSubmit}
-      className="border border-slate/10 bg-white p-6 sm:p-8"
+      className="relative border border-slate/10 bg-white p-6 sm:p-8"
       noValidate
     >
       <div className="grid grid-cols-2 gap-2">
@@ -58,6 +58,7 @@ export function QuoteForm() {
           <button
             key={value}
             type="button"
+            aria-pressed={audience === value}
             onClick={() => setAudience(value)}
             className={`px-4 py-3 font-heading text-sm font-semibold tracking-widest uppercase transition-colors ${
               audience === value

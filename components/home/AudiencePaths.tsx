@@ -6,12 +6,16 @@ const paths = [
   {
     title: "Homeowners",
     body: "The last door you buy—custom TruCoat finishes, multipoint security, and energy that shows up on the bill.",
-    href: "/#quote",
+    href: "/quote",
     cta: "Get My Quote",
     detail: "Most quotes start here",
     image: "/home/feature-1.png",
     alt: "Altitude fiberglass entry door on a residential home",
-    outcomes: ["Factory-matched finish", "24-hour quote", "Lifetime frame warranty"],
+    outcomes: [
+      "Factory-matched finish",
+      "24-hour response",
+      "Lifetime frame warranty",
+    ],
   },
   {
     title: "Contractors",
@@ -91,10 +95,12 @@ export function AudiencePaths() {
 
       <div className="border-t border-white/10 px-5 py-5 text-center sm:px-8">
         <a
-          href={site.phoneHref}
+          href={site.bookCallHref}
+          target="_blank"
+          rel="noopener noreferrer"
           className="text-[13px] font-semibold tracking-widest text-white/70 uppercase transition-colors hover:text-sky"
         >
-          Prefer to talk? {site.phone}
+          Prefer to talk? Book a Call
         </a>
       </div>
     </section>

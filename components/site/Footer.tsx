@@ -4,7 +4,7 @@ import { footerLinks, nav, site } from "@/content/site";
 
 export function Footer() {
   return (
-    <footer className="relative overflow-hidden bg-ink text-white">
+    <footer className="relative overflow-hidden bg-ink pb-24 text-white md:pb-0">
       <div className="mx-auto max-w-295 px-5 pt-20 sm:px-8 sm:pt-24">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-8">
           <div className="lg:col-span-5">
@@ -82,7 +82,7 @@ export function Footer() {
                 <span className="text-white/45">{site.hours}</span>
               </p>
               <Link
-                href="/#quote"
+                href="/quote"
                 className="mt-6 inline-flex items-center text-[12px] font-semibold tracking-widest text-sky uppercase"
               >
                 Start a quote

@@ -2,6 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { trackGenerateLead } from "@/lib/analytics";
 
 type Audience = "homeowner" | "contractor";
 
@@ -21,6 +22,8 @@ export function HomeQuoteForm() {
 
     const form = e.currentTarget;
     const data = new FormData(form);
+    data.set("source", "quote");
+    data.set("sourceLabel", "Homepage quote form");
     data.set("audience", audience);
     data.set(
       "projectType",
@@ -42,6 +45,12 @@ export function HomeQuoteForm() {
       if (!res.ok || !json.ok) {
         throw new Error(json.error || "Something went wrong. Please try again.");
       }
+      trackGenerateLead({
+        leadType: "quote",
+        formId: "home_quote",
+        audience,
+        projectType: String(data.get("projectType") || "") || undefined,
+      });
       router.push("/quote/thank-you");
     } catch (err) {
       setError(err instanceof Error ? err.message : "Unable to submit quote.");

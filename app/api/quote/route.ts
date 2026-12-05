@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { sendLeadEmail, type LeadSource } from "@/lib/mail";
 
 export async function POST(request: Request) {
   try {
@@ -14,7 +15,13 @@ export async function POST(request: Request) {
     const location = String(form.get("location") || "").trim();
     const projectType = String(form.get("projectType") || "").trim();
     const audience = String(form.get("audience") || "").trim();
+    const company = String(form.get("company") || "").trim();
     const message = String(form.get("message") || "").trim();
+    const sourceRaw = String(form.get("source") || "quote").trim();
+    const source: LeadSource = sourceRaw === "contact" ? "contact" : "quote";
+    const sourceLabel =
+      String(form.get("sourceLabel") || "").trim() ||
+      (source === "contact" ? "Contact page" : "Quote form");
 
     if (!name || !email) {
       return NextResponse.json(
@@ -38,63 +45,41 @@ export async function POST(request: Request) {
     }
 
     const payload = {
+      source,
+      sourceLabel,
       name,
       email,
       phone,
       location,
       projectType,
       audience,
+      company,
       message,
       submittedAt: new Date().toISOString(),
     };
 
-    const resendKey = process.env.RESEND_API_KEY;
-    const to = process.env.QUOTE_TO_EMAIL || "info@altitudedoors.com";
+    try {
+      const provider = await sendLeadEmail(payload);
 
-    if (resendKey) {
-      const res = await fetch("https://api.resend.com/emails", {
-        method: "POST",
-        headers: {
-          Authorization: `Bearer ${resendKey}`,
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({
-          from: process.env.QUOTE_FROM_EMAIL || "Altitude Doors <onboarding@resend.dev>",
-          to: [to],
-          reply_to: email,
-          subject: `Quote request — ${name} (${audience || "lead"})`,
-          text: [
-            `New quote request from altitudedoors.com`,
-            ``,
-            `Name: ${name}`,
-            `Email: ${email}`,
-            `Phone: ${phone}`,
-            `Location: ${location || "—"}`,
-            `Audience: ${audience || "—"}`,
-            `Project type: ${projectType || "—"}`,
-            ``,
-            `Message:`,
-            message,
-          ].join("\n"),
-        }),
-      });
+      if (!provider) {
+        if (process.env.NODE_ENV === "production") {
+          console.error(
+            "[quote] No mail provider configured (set GMAIL_USER + GMAIL_APP_PASSWORD)",
+          );
+          return NextResponse.json(
+            { ok: false, error: "Unable to send your request right now." },
+            { status: 503 },
+          );
+        }
 
-      if (!res.ok) {
-        const detail = await res.text();
-        console.error("Resend error", detail);
-        return NextResponse.json(
-          { ok: false, error: "Unable to send your request right now." },
-          { status: 502 },
-        );
+        console.info("[lead] (dev, no mail provider)", payload);
       }
-    } else if (process.env.NODE_ENV === "production") {
-      console.error("[quote] RESEND_API_KEY is not configured");
+    } catch (error) {
+      console.error("[lead] send failed", error);
       return NextResponse.json(
         { ok: false, error: "Unable to send your request right now." },
-        { status: 503 },
+        { status: 502 },
       );
-    } else {
-      console.info("[quote]", payload);
     }
 
     return NextResponse.json({ ok: true });

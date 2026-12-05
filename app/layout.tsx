@@ -1,5 +1,10 @@
 import type { Metadata } from "next";
 import { Barlow, Barlow_Condensed } from "next/font/google";
+import {
+  AnalyticsNoscript,
+  AnalyticsPageViews,
+  AnalyticsScripts,
+} from "@/components/analytics/Analytics";
 import { Footer } from "@/components/site/Footer";
 import { Header } from "@/components/site/Header";
 import { MobileCtaBar } from "@/components/site/MobileCtaBar";
@@ -108,7 +113,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${barlow.variable} ${barlowCondensed.variable} h-full antialiased`}
     >
+      <AnalyticsScripts />
       <body className="flex min-h-full flex-col bg-paper text-ink">
+        <AnalyticsNoscript />
+        <AnalyticsPageViews />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
+import { TrackedAnchor } from "@/components/analytics/TrackedAnchor";
 import { QuoteCta } from "@/components/site/QuoteCta";
 import { nav, site } from "@/content/site";
 
@@ -169,12 +170,14 @@ export function Header() {
           </nav>
 
           <div className="flex items-center gap-3 sm:gap-4">
-            <a
+            <TrackedAnchor
               href={site.phoneHref}
+              ctaId="header_phone"
+              ctaText={site.phone}
               className="hidden text-[13px] font-semibold tracking-wide text-white/90 transition-colors hover:text-sky xl:inline"
             >
               {site.phone}
-            </a>
+            </TrackedAnchor>
             <QuoteCta className="hidden md:inline-flex" />
             <button
               ref={menuButtonRef}

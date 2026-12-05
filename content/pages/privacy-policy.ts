@@ -38,7 +38,7 @@ export const privacyPolicyPage: PageContent = {
     },
     {
       title: "Cookies and analytics",
-      body: "We use Google Analytics to understand how visitors use our site so we can improve it. Google Analytics uses cookies to collect information such as your IP address and browsing activity. You can learn how Google handles this data at policies.google.com/privacy, and you can opt out using Google’s browser add-on at tools.google.com/dlpage/gaoptout. Most browsers let you block or delete cookies through their settings. Turning off cookies may affect how parts of our site work.",
+      body: "We use Google Tag Manager and Google Analytics to understand how visitors use our site, measure marketing performance, and improve our services. These tools may use cookies and similar technologies to collect information such as your IP address, device details, and browsing activity (including form submissions and call-to-action clicks). You can learn how Google handles this data at policies.google.com/privacy, and you can opt out of Google Analytics using Google’s browser add-on at tools.google.com/dlpage/gaoptout. Most browsers let you block or delete cookies through their settings. Turning off cookies may affect how parts of our site work.",
     },
     {
       title: "How we share your information",

@@ -3,6 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { contactTopics } from "@/content/pages/contact";
+import { trackGenerateLead } from "@/lib/analytics";
 
 export function ContactForm() {
   const router = useRouter();
@@ -23,6 +24,9 @@ export function ContactForm() {
     const details = String(data.get("message") || "").trim();
 
     data.set("name", [firstName, lastName].filter(Boolean).join(" "));
+    data.set("source", "contact");
+    data.set("sourceLabel", "Contact page");
+    data.set("company", company);
     data.set("projectType", topic || "General Inquiry");
     data.set(
       "audience",
@@ -30,13 +34,7 @@ export function ContactForm() {
     );
     data.set(
       "message",
-      [
-        topic ? `Inquiry type: ${topic}` : null,
-        company ? `Company: ${company}` : null,
-        details || "Contact page inquiry. Please follow up.",
-      ]
-        .filter(Boolean)
-        .join("\n"),
+      details || "Contact page inquiry. Please follow up.",
     );
 
     try {
@@ -48,6 +46,12 @@ export function ContactForm() {
       if (!res.ok || !json.ok) {
         throw new Error(json.error || "Something went wrong. Please try again.");
       }
+      trackGenerateLead({
+        leadType: "contact",
+        formId: "contact_page",
+        audience: topic === "Become a Dealer" ? "contractor" : "contact",
+        projectType: topic || undefined,
+      });
       router.push("/contact/thank-you");
     } catch (err) {
       setError(err instanceof Error ? err.message : "Unable to send message.");

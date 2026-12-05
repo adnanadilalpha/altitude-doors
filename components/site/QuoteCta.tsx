@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useId, useRef, useState } from "react";
+import { trackCtaClick } from "@/lib/analytics";
 import { site } from "@/content/site";
 
 type QuoteCtaProps = {
@@ -101,7 +102,14 @@ export function QuoteCta({
             rel="noopener noreferrer"
             role="menuitem"
             className="group flex items-start gap-3 px-4 py-4 transition-colors hover:bg-white/5"
-            onClick={() => setOpen(false)}
+            onClick={() => {
+              trackCtaClick({
+                ctaId: "nav_book_call",
+                ctaText: "Book a Call",
+                destination: site.bookCallHref,
+              });
+              setOpen(false);
+            }}
           >
             <span
               aria-hidden

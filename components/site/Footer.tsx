@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { TrackedAnchor } from "@/components/analytics/TrackedAnchor";
 import { footerLinks, nav, site } from "@/content/site";
 
 export function Footer() {
@@ -21,12 +22,14 @@ export function Footer() {
               Complete fiberglass entry door systems, engineered and finished in
               Pueblo, Colorado. Shipped nationwide.
             </p>
-            <a
+            <TrackedAnchor
               href={site.phoneHref}
+              ctaId="footer_phone"
+              ctaText={site.phone}
               className="mt-8 inline-block font-heading text-3xl font-semibold tracking-tight transition-colors hover:text-sky sm:text-4xl"
             >
               {site.phone}
-            </a>
+            </TrackedAnchor>
             <a
               href={site.emailHref}
               className="mt-2 block text-sm text-white/60 transition-colors hover:text-sky"

@@ -50,10 +50,10 @@ export const metadata: Metadata = {
       "Premium fiberglass door systems engineered as one complete assembly. Built in Pueblo, Colorado. Lifetime warranty on frames.",
     images: [
       {
-        url: "/home/hero-house.jpg",
-        width: 1920,
-        height: 1279,
-        alt: "Altitude fiberglass entry door on a Colorado home",
+        url: "/home/hero-entry.jpg",
+        width: 1024,
+        height: 764,
+        alt: "Black Altitude fiberglass entry door on a wood-and-stone Colorado home",
       },
     ],
   },
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     title: "Altitude Doors | Fiberglass Door Systems",
     description:
       "Complete fiberglass door systems manufactured in Pueblo, Colorado.",
-    images: ["/home/hero-house.jpg"],
+    images: ["/home/hero-entry.jpg"],
   },
   robots: {
     index: true,

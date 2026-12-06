@@ -54,7 +54,7 @@ export const finishesPage: PageContent = {
   sections: [
     {
       title: "Not just paint. A system.",
-      body: "TruCoat delivers a smooth surface finish with high surface hardness, exceptional adhesion, and superior fade resistance. Because every painted component of an Altitude door is made from fiberglass, tonal color variances caused by dissimilar materials are eliminated entirely. Paint on the door frame components is oven-cured, creating unparalleled durability that withstands harsh weather and maintains its appearance over time.",
+      body: "TruCoat delivers a smooth surface finish with high surface hardness, exceptional adhesion, and superior fade resistance, meeting AAMA 625 for color and gloss retention. Because every painted component of an Altitude door is made from fiberglass, tonal color variances caused by dissimilar materials are eliminated entirely. Paint on the door frame components is oven-cured to 8H pencil hardness, creating unparalleled durability that withstands harsh weather and maintains its appearance over time.",
       image: {
         src: "/products/finishes/swatch.png",
         alt: "Altitude TruCoat full color swatch",

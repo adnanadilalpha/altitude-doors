@@ -1,0 +1,21 @@
+route,file,type,title_metadata_present,linked_from
+/,app/page.tsx,static,yes,"Header; Footer; thank-you pages; home"
+/products,app/products/page.tsx,static,yes,"nav; product-nav; Header; Footer; Hero; DoorSystem; ContractorsPage; thank-you; not-found; quote page; sitemap"
+/entry-doors,app/entry-doors/page.tsx,static,yes,"nav; product-nav; Footer; products content; about; sitemap"
+/frame-system,app/frame-system/page.tsx,static,yes,"nav; product-nav; Footer; DoorSystem; products content; about; sitemap"
+/slabs,app/slabs/page.tsx,static,yes,"nav; product-nav; Footer; DoorSystem; products content; about; sitemap; redirect target for /slabs/:slug"
+/finishes,app/finishes/page.tsx,static,yes,"nav; product-nav; Footer; DoorSystem; products content; about; sitemap"
+/hardware,app/hardware/page.tsx,static,yes,"nav; product-nav; Footer; DoorSystem; products content; about; sitemap"
+/glass,app/glass/page.tsx,static,yes,"nav; product-nav; Footer; DoorSystem; products content; about; sitemap"
+/for-contractors,app/for-contractors/page.tsx,static,yes,"nav; footerLinks; AudiencePaths; about paths; sitemap"
+/about,app/about/page.tsx,static,yes,"nav; footerLinks; DoorSystem; redirect from /why-fiberglass; sitemap"
+/contact,app/contact/page.tsx,static,yes,"nav; footerLinks; ContractorsPage; sitemap"
+/quote,app/quote/page.tsx,static,yes,"Header; QuoteCta; MobileCtaBar; Footer; many page CTAs; not-found; sitemap"
+/warranty,app/warranty/page.tsx,static,yes,"footerLinks; DoorSystem; sitemap"
+/privacy-policy,app/privacy-policy/page.tsx,static,yes,"footerLinks; sitemap"
+/quote/thank-you,app/quote/thank-you/page.tsx,static,yes,"QuoteForm router.push; HomeQuoteForm router.push"
+/contact/thank-you,app/contact/thank-you/page.tsx,static,yes,"ContactForm router.push"
+/api/quote,app/api/quote/route.ts,route-handler,n/a,"fetch from QuoteForm; HomeQuoteForm; ContactForm"
+/sitemap.xml,app/sitemap.ts,sitemap,n/a,robots.ts
+/robots.txt,app/robots.ts,robots,n/a,crawlers
+(404),app/not-found.tsx,not-found,no,unmatched routes

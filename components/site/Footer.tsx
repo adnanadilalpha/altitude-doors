@@ -97,9 +97,15 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-16 flex flex-col gap-2 border-t border-white/10 py-6 text-xs text-white/40 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-16 flex flex-col gap-4 border-t border-white/10 py-6 text-xs text-white/40 sm:flex-row sm:items-center sm:justify-between">
           <p>© 2026 {site.name}. All rights reserved.</p>
-          <p>Made in Colorado</p>
+          <Image
+            src="/brand/made-in-colorado.png"
+            alt="Proudly made in Colorado"
+            width={160}
+            height={120}
+            className="h-16 w-auto sm:h-18"
+          />
         </div>
       </div>
 

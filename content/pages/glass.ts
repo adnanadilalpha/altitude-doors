@@ -27,7 +27,7 @@ export const glassPage: PageContent = {
   slug: "glass",
   title: "Glass options tailored to your project.",
   description:
-    "Altitude glass options for light, privacy, and curb appeal—LoE coatings, tempered safety glass, decorative films, and Innovia blinds.",
+    "Altitude glass options for light, privacy, and curb appeal—LoE coatings, tempered safety glass, decorative films, and enclosed blinds.",
   eyebrow: "Glass",
   intro:
     "The glass shapes your entryway’s light, privacy, and curb appeal. Altitude works with you to specify the exact glass style and security for your entry door.",
@@ -73,8 +73,8 @@ export const glassPage: PageContent = {
       })),
     },
     {
-      title: "Innovia blinds between the glass",
-      body: "Innovia blinds between the glass are available as an upgrade for privacy and light control without dusting traditional blinds—sealed inside the IGU.",
+      title: "Enclosed blinds between the glass",
+      body: "Enclosed blinds between the glass are available as an upgrade for privacy and light control without dusting traditional blinds—sealed inside the IGU.",
     },
   ],
 };

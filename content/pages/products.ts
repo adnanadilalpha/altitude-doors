@@ -53,7 +53,7 @@ export const productsPage: PageContent = {
         {
           label: "Glass",
           href: "/glass",
-          body: "LoE coatings, tempered safety glass, decorative films, and Innovia blinds.",
+          body: "LoE coatings, tempered safety glass, decorative films, and enclosed blinds.",
           image: "/products/glass/rain.jpg",
         },
       ],

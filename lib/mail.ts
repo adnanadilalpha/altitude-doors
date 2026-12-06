@@ -2,6 +2,12 @@ import nodemailer from "nodemailer";
 
 export type LeadSource = "quote" | "contact";
 
+export type LeadAttachment = {
+  filename: string;
+  contentType: string;
+  content: Buffer;
+};
+
 export type LeadMailPayload = {
   source: LeadSource;
   sourceLabel: string;
@@ -14,6 +20,7 @@ export type LeadMailPayload = {
   company: string;
   message: string;
   submittedAt: string;
+  attachments?: LeadAttachment[];
 };
 
 const brand = {
@@ -76,6 +83,13 @@ function rowsFor(payload: LeadMailPayload) {
     { label: "Source", value: payload.sourceLabel },
     { label: "Submitted", value: payload.submittedAt },
   );
+
+  if (payload.attachments?.length) {
+    rows.push({
+      label: "Attachments",
+      value: payload.attachments.map((file) => file.filename).join(", "),
+    });
+  }
 
   return rows;
 }
@@ -213,6 +227,11 @@ async function sendWithGmail(payload: LeadMailPayload, toOverride?: string) {
     subject: subjectForLead(payload),
     text: buildLeadText(payload),
     html: buildLeadHtml(payload),
+    attachments: payload.attachments?.map((file) => ({
+      filename: file.filename,
+      content: file.content,
+      contentType: file.contentType,
+    })),
   });
 
   return "gmail" as const;
@@ -243,6 +262,11 @@ async function sendWithResend(payload: LeadMailPayload, toOverride?: string) {
       subject: subjectForLead(payload),
       text: buildLeadText(payload),
       html: buildLeadHtml(payload),
+      attachments: payload.attachments?.map((file) => ({
+        filename: file.filename,
+        content: file.content.toString("base64"),
+        content_type: file.contentType,
+      })),
     }),
   });
 

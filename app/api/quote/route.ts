@@ -1,5 +1,77 @@
 import { NextResponse } from "next/server";
-import { sendLeadEmail, type LeadSource } from "@/lib/mail";
+import {
+  sendLeadEmail,
+  type LeadAttachment,
+  type LeadSource,
+} from "@/lib/mail";
+
+const MAX_FILES = 5;
+const MAX_FILE_BYTES = 5 * 1024 * 1024;
+const MAX_TOTAL_BYTES = 15 * 1024 * 1024;
+const ALLOWED_TYPES = new Set([
+  "application/pdf",
+  "image/jpeg",
+  "image/png",
+  "image/webp",
+  "image/heic",
+  "image/heif",
+  "application/msword",
+  "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+]);
+
+async function collectAttachments(
+  form: FormData,
+): Promise<{ attachments: LeadAttachment[]; error?: string }> {
+  const entries = form
+    .getAll("attachments")
+    .filter((value): value is File => value instanceof File && value.size > 0);
+
+  if (entries.length === 0) return { attachments: [] };
+
+  if (entries.length > MAX_FILES) {
+    return {
+      attachments: [],
+      error: `Please attach at most ${MAX_FILES} files.`,
+    };
+  }
+
+  let total = 0;
+  const attachments: LeadAttachment[] = [];
+
+  for (const file of entries) {
+    if (file.size > MAX_FILE_BYTES) {
+      return {
+        attachments: [],
+        error: `Each file must be under ${MAX_FILE_BYTES / (1024 * 1024)}MB.`,
+      };
+    }
+
+    const type = file.type || "application/octet-stream";
+    if (!ALLOWED_TYPES.has(type)) {
+      return {
+        attachments: [],
+        error: "Attachments must be PDF, Word, or image files.",
+      };
+    }
+
+    total += file.size;
+    if (total > MAX_TOTAL_BYTES) {
+      return {
+        attachments: [],
+        error: "Total attachment size must stay under 15MB.",
+      };
+    }
+
+    const buffer = Buffer.from(await file.arrayBuffer());
+    attachments.push({
+      filename: file.name.replace(/[^\w.\- ()[\]]+/g, "_").slice(0, 120) || "attachment",
+      contentType: type,
+      content: buffer,
+    });
+  }
+
+  return { attachments };
+}
 
 export async function POST(request: Request) {
   try {
@@ -44,6 +116,18 @@ export async function POST(request: Request) {
       );
     }
 
+    const { attachments, error: attachmentError } =
+      source === "quote"
+        ? await collectAttachments(form)
+        : { attachments: [] as LeadAttachment[] };
+
+    if (attachmentError) {
+      return NextResponse.json(
+        { ok: false, error: attachmentError },
+        { status: 400 },
+      );
+    }
+
     const payload = {
       source,
       sourceLabel,
@@ -56,6 +140,7 @@ export async function POST(request: Request) {
       company,
       message,
       submittedAt: new Date().toISOString(),
+      attachments,
     };
 
     try {
@@ -72,7 +157,14 @@ export async function POST(request: Request) {
           );
         }
 
-        console.info("[lead] (dev, no mail provider)", payload);
+        console.info("[lead] (dev, no mail provider)", {
+          ...payload,
+          attachments: attachments.map((file) => ({
+            filename: file.filename,
+            contentType: file.contentType,
+            bytes: file.content.length,
+          })),
+        });
       }
     } catch (error) {
       console.error("[lead] send failed", error);

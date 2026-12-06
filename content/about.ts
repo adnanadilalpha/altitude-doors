@@ -81,7 +81,7 @@ export const aboutPage = {
       },
       {
         label: "Glass",
-        body: "LoE, decorative films, Innovia blinds.",
+        body: "LoE, decorative films, enclosed blinds.",
         href: "/glass",
         image: "/products/glass/rain.jpg",
         alt: "Altitude decorative rain glass",

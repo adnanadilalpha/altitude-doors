@@ -18,7 +18,7 @@ export const entryDoorsPage: PageContent = {
     },
     {
       title: "Glazed",
-      body: "Bring natural light and visual depth to any entryway. Glazed entry doors are available with the full range of Altitude glass options including LoE coatings, decorative glass, and Innovia blinds between the glass.",
+      body: "Bring natural light and visual depth to any entryway. Glazed entry doors are available with the full range of Altitude glass options including LoE coatings, decorative glass, and enclosed blinds between the glass.",
       image: {
         src: "/products/slabs/fullvue.png",
         alt: "Altitude FullVue glazed fiberglass door slab",
@@ -30,7 +30,7 @@ export const entryDoorsPage: PageContent = {
             "Full glass customization — LoE-180, LoE-366, i89, decorative, PVB laminate",
             "3.9mm glass standard — stronger and quieter than industry-standard 3.0mm",
             "Preserve film included on all glazed doors",
-            "Innovia blinds between the glass available as an upgrade",
+            "Enclosed blinds between the glass available as an upgrade",
           ],
         },
       ],

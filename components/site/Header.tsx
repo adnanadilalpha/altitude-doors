@@ -103,7 +103,7 @@ export function Header() {
                       </svg>
                     </Link>
 
-                    <div className="invisible absolute left-1/2 top-full z-30 w-140 -translate-x-1/2 pt-3 opacity-0 transition duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+                    <div className="invisible absolute left-1/2 top-full z-30 w-180 -translate-x-1/2 pt-3 opacity-0 transition duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
                       <div className="overflow-hidden border border-white/10 bg-ink/95 shadow-[0_24px_60px_rgba(0,0,0,0.45)] backdrop-blur-md">
                         <div className="flex items-center justify-between border-b border-white/8 px-5 py-3.5">
                           <p className="text-[10px] font-semibold tracking-widest text-sky uppercase">
@@ -117,26 +117,45 @@ export function Header() {
                           </Link>
                         </div>
 
-                        <div className="grid grid-cols-2 gap-px bg-white/6 p-px">
-                          {item.children.map((child) => (
-                            <Link
-                              key={child.href}
-                              href={child.href}
-                              className="group/item flex flex-col gap-1 bg-ink px-5 py-4 transition-colors hover:bg-white/5"
-                              aria-current={
-                                pathname === child.href ? "page" : undefined
-                              }
-                            >
-                              <span className="text-sm font-semibold tracking-wide text-white transition-colors group-hover/item:text-sky-bright">
-                                {child.label}
-                              </span>
-                              {"description" in child && child.description ? (
-                                <span className="text-xs leading-snug text-white/40">
-                                  {child.description}
+                        <div className="grid grid-cols-[1fr_11rem]">
+                          <div className="grid grid-cols-2 gap-px bg-white/6 p-px">
+                            {item.children.map((child) => (
+                              <Link
+                                key={child.href}
+                                href={child.href}
+                                className="group/item flex flex-col gap-1 bg-ink px-5 py-4 transition-colors hover:bg-white/5"
+                                aria-current={
+                                  pathname === child.href ? "page" : undefined
+                                }
+                              >
+                                <span className="text-sm font-semibold tracking-wide text-white transition-colors group-hover/item:text-sky-bright">
+                                  {child.label}
                                 </span>
-                              ) : null}
-                            </Link>
-                          ))}
+                                {"description" in child && child.description ? (
+                                  <span className="text-xs leading-snug text-white/40">
+                                    {child.description}
+                                  </span>
+                                ) : null}
+                              </Link>
+                            ))}
+                          </div>
+
+                          <Link
+                            href="/products"
+                            className="group/photo relative min-h-full overflow-hidden bg-ink"
+                            aria-label="View all products"
+                          >
+                            <Image
+                              src="/products/heroes/nav-entry.jpg"
+                              alt="Black Altitude fiberglass entry door with sidelite"
+                              fill
+                              sizes="176px"
+                              className="object-cover transition-transform duration-500 group-hover/photo:scale-105"
+                            />
+                            <span className="absolute inset-x-0 bottom-0 bg-linear-to-t from-ink/90 to-transparent px-3 pb-3 pt-10 text-[10px] font-semibold tracking-widest text-white uppercase">
+                              Overview
+                            </span>
+                          </Link>
                         </div>
 
                         <div className="border-t border-white/8 px-5 py-3.5">

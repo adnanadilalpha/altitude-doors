@@ -130,6 +130,27 @@ export function QuoteForm() {
             }
           />
         </div>
+        <div className="sm:col-span-2">
+          <label
+            className="block text-sm font-medium text-slate"
+            htmlFor="attachments"
+          >
+            Attachments{" "}
+            <span className="font-normal text-muted">(optional)</span>
+          </label>
+          <input
+            id="attachments"
+            name="attachments"
+            type="file"
+            multiple
+            accept=".pdf,.png,.jpg,.jpeg,.webp,.heic,.doc,.docx,application/pdf,image/*"
+            className="mt-1.5 w-full border border-slate/15 bg-paper px-3 py-3 text-sm text-slate file:mr-3 file:border-0 file:bg-mist file:px-3 file:py-1.5 file:text-xs file:font-semibold file:tracking-widest file:text-slate file:uppercase outline-none focus:border-sky"
+          />
+          <p className="mt-1.5 text-xs text-muted">
+            Plans, photos, or specs — up to 5 files, 5MB each (PDF, Word, or
+            images).
+          </p>
+        </div>
       </div>
 
       {/* Honeypot */}

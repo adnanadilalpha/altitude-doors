@@ -6,12 +6,12 @@ export function Hero() {
     <section className="relative min-h-dvh overflow-hidden bg-slate-deep">
       <div className="absolute inset-0">
         <Image
-          src="/home/hero-house.jpg"
-          alt="Altitude fiberglass entry door installed on a Colorado home"
+          src="/home/hero-entry.jpg"
+          alt="Black Altitude fiberglass entry door on a wood-and-stone Colorado home"
           fill
           priority
           sizes="100vw"
-          className="object-cover object-[68%_42%] sm:object-[center_36%]"
+          className="object-cover object-[62%_42%] sm:object-[58%_40%]"
         />
         <div
           className="absolute inset-0"

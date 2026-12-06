@@ -34,8 +34,8 @@ export const productHeroImages: Record<string, { src: string; alt: string }> = {
     alt: "Altitude multipoint lock handle set",
   },
   glass: {
-    src: "/products/glass/rain.jpg",
-    alt: "Altitude decorative rain glass texture",
+    src: "/products/heroes/glass.jpg",
+    alt: "Decorative rain glass with a living space visible beyond",
   },
 };
 

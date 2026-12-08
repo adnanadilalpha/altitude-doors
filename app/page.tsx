@@ -3,7 +3,6 @@ import { AudiencePaths } from "@/components/home/AudiencePaths";
 import { DoorSystem } from "@/components/home/DoorSystem";
 import { Hero } from "@/components/home/Hero";
 import { Process } from "@/components/home/Process";
-import { Testimonials } from "@/components/home/Testimonials";
 import { TrustBar } from "@/components/home/TrustBar";
 
 export const metadata: Metadata = {
@@ -22,7 +21,6 @@ export default function HomePage() {
       <TrustBar />
       <DoorSystem />
       <AudiencePaths />
-      <Testimonials />
       <Process />
     </>
   );

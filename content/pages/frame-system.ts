@@ -19,7 +19,7 @@ export const frameSystemPage: PageContent = {
     },
     {
       title: "High-performance sill",
-      body: "Measuring only 1 1/2″ tall, our door sill achieves a higher design pressure rating while improving energy efficiency. The anodized aluminum sill cover is fully supported with an injection-molded ABS base. A durable thermal break is created with the fixed fiberglass sill riser. 99% of water is deflected by two pressure-equalized drip caps.",
+      body: "Measuring only 1 1/2″ tall, our door sill achieves a higher design pressure rating while improving energy efficiency. The anodized aluminum sill cover is fully supported with an injection-molded ABS base. A durable thermal break is created with the fixed fiberglass sill riser. Sill, door sweep, and weatherstrip system have been lab tested to DP-100 water penetration resistance.",
       image: {
         src: "/products/frame/sill.png",
         alt: "Altitude sill cross-section with clear anodized aluminum",

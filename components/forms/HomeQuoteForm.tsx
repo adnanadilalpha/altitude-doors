@@ -142,6 +142,27 @@ export function HomeQuoteForm() {
             className={`${inputClass} resize-y`}
           />
         </div>
+        <div className="sm:col-span-2">
+          <label
+            htmlFor="hq-attachments"
+            className="block text-sm font-medium text-slate-deep"
+          >
+            Attachments{" "}
+            <span className="font-normal text-muted">(optional)</span>
+          </label>
+          <input
+            id="hq-attachments"
+            name="attachments"
+            type="file"
+            multiple
+            accept=".pdf,.png,.jpg,.jpeg,.webp,.heic,.doc,.docx,application/pdf,image/*"
+            className={`${inputClass} file:mr-3 file:border-0 file:bg-mist file:px-3 file:py-1.5 file:text-xs file:font-semibold file:tracking-widest file:text-slate file:uppercase`}
+          />
+          <p className="mt-1.5 text-xs text-muted">
+            Plans, photos, or specs — up to 5 files, 5MB each (PDF, Word, or
+            images).
+          </p>
+        </div>
       </div>
 
       <input

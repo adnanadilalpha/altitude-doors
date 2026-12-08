@@ -62,16 +62,30 @@ export function Footer() {
                 Company
               </p>
               <ul className="mt-5 space-y-3">
-                {footerLinks.map((link) => (
-                  <li key={link.href}>
-                    <Link
-                      href={link.href}
-                      className="text-sm text-white/75 transition-colors hover:text-sky"
-                    >
-                      {link.label}
-                    </Link>
-                  </li>
-                ))}
+                {footerLinks.map((link) => {
+                  const external = link.href.startsWith("http");
+                  return (
+                    <li key={link.href}>
+                      {external ? (
+                        <a
+                          href={link.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-sm text-white/75 transition-colors hover:text-sky"
+                        >
+                          {link.label}
+                        </a>
+                      ) : (
+                        <Link
+                          href={link.href}
+                          className="text-sm text-white/75 transition-colors hover:text-sky"
+                        >
+                          {link.label}
+                        </Link>
+                      )}
+                    </li>
+                  );
+                })}
               </ul>
             </div>
 

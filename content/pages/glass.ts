@@ -43,16 +43,6 @@ export const glassPage: PageContent = {
     {
       title: "LoE coating",
       body: "Our standard glass includes a Low-E (low-emissivity) coating — a microscopically thin, transparent layer that reflects heat while letting visible light through. The result is better comfort near the door year-round, less heat transfer, and added protection against the UV rays that fade floors and furnishings, all without changing how clear the glass looks.",
-      blocks: [
-        {
-          type: "list",
-          items: [
-            "Solar-tuned LoE options including LoE-180, LoE-366, and i89",
-            "3.9mm glass standard — stronger and quieter than typical 3.0mm",
-            "PVB laminate options available",
-          ],
-        },
-      ],
     },
     {
       title: "Tempered safety glass",

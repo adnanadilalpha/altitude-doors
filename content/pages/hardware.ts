@@ -20,6 +20,10 @@ export const hardwarePage: PageContent = {
     {
       title: "Stainless steel Lift-Off hinges",
       body: "Our standard hinge is a durable stainless steel Lift-Off hinge designed for reliability and ease of use. The Lift-Off feature allows effortless removal and reinstallation of the door panel without tools.",
+      image: {
+        src: "/products/hardware/lift-off-hinge.jpg",
+        alt: "Stainless steel Lift-Off hinge with internal mechanism cutaway",
+      },
       blocks: [
         {
           type: "paragraph",

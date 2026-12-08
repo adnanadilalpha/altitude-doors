@@ -64,6 +64,10 @@ export const footerLinks = [
   { label: "Contact", href: "/contact" },
   { label: "Warranty", href: "/warranty" },
   { label: "Privacy Policy", href: "/privacy-policy" },
+  {
+    label: "Dealer Login",
+    href: "https://wdq.altitudedoors.com/dealers/",
+  },
 ] as const;
 
 export const testimonials = [

@@ -6,7 +6,13 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: ["/quote/thank-you", "/contact/thank-you"],
+      // Thin / non-indexable surfaces
+      disallow: [
+        "/quote/thank-you",
+        "/contact/thank-you",
+        "/gone",
+        "/api/",
+      ],
     },
     sitemap: `${site.url}/sitemap.xml`,
   };

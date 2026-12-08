@@ -7,7 +7,8 @@ export const site = {
   bookCallHref: "https://calendly.com/altitudedoors/30min",
   email: "info@altitudedoors.com",
   emailHref: "mailto:info@altitudedoors.com",
-  url: "https://altitudedoors.com",
+  // Canonical host is www — apex redirects there on Vercel.
+  url: "https://www.altitudedoors.com",
   location: {
     city: "Pueblo",
     region: "CO",

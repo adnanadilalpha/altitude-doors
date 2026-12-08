@@ -1,8 +1,10 @@
 import { NextResponse, type NextRequest } from "next/server";
 
 /**
- * Old WordPress / junk URLs with no replacement — return 410 Gone
- * so Google drops them instead of soft-404 → home.
+ * Old WordPress / junk URLs with no replacement.
+ * Return hard 404 (not 410) so Search Console buckets them under
+ * “Not found (404)” instead of “URL blocked due to other 4xx”.
+ * Google treats 404 and 410 the same for indexing.
  */
 const GONE = new Set([
   "/shop",
@@ -29,6 +31,16 @@ const GONE = new Set([
   "/wp-content/uploads/2023/06/Arched-Three-Panel.pdf",
 ]);
 
+function removedResponse(request: NextRequest) {
+  return NextResponse.rewrite(new URL("/gone", request.url), {
+    status: 404,
+    headers: {
+      "X-Robots-Tag": "noindex, nofollow",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+    },
+  });
+}
+
 export function proxy(request: NextRequest) {
   const pathname = request.nextUrl.pathname;
   const normalized =
@@ -36,10 +48,19 @@ export function proxy(request: NextRequest) {
       ? pathname.slice(0, -1)
       : pathname;
 
-  if (GONE.has(normalized) || normalized.startsWith("/layout_tag")) {
-    return NextResponse.rewrite(new URL("/gone", request.url), {
-      status: 410,
+  // Direct /gone hits must also be 404 (not 200 / not 410).
+  if (normalized === "/gone") {
+    return NextResponse.rewrite(request.nextUrl, {
+      status: 404,
+      headers: {
+        "X-Robots-Tag": "noindex, nofollow",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+      },
     });
+  }
+
+  if (GONE.has(normalized) || normalized.startsWith("/layout_tag")) {
+    return removedResponse(request);
   }
 
   return NextResponse.next();
@@ -47,6 +68,8 @@ export function proxy(request: NextRequest) {
 
 export const config = {
   matcher: [
+    "/gone",
+    "/gone/",
     "/shop",
     "/shop/",
     "/checkout",

@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Gone",
+  title: "Page Removed",
   description: "This page has been permanently removed.",
   robots: { index: false, follow: false },
+  alternates: { canonical: "/gone" },
 };
 
 export default function GonePage() {
@@ -12,7 +13,7 @@ export default function GonePage() {
     <section className="bg-paper pt-16 sm:pt-18">
       <div className="mx-auto max-w-3xl px-5 py-24 text-center sm:px-8 sm:py-32">
         <p className="text-[11px] font-semibold tracking-widest text-sky-deep uppercase">
-          410
+          404
         </p>
         <h1 className="mt-4 font-heading text-4xl font-semibold tracking-tight text-slate-deep sm:text-5xl">
           This page is gone.

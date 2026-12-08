@@ -73,6 +73,15 @@ async function collectAttachments(
   return { attachments };
 }
 
+/** Googlebot / accidental crawls — hard 404, not 405 Method Not Allowed. */
+export function GET() {
+  return NextResponse.json({ ok: false, error: "Not found" }, { status: 404 });
+}
+
+export function HEAD() {
+  return new NextResponse(null, { status: 404 });
+}
+
 export async function POST(request: Request) {
   try {
     const form = await request.formData();

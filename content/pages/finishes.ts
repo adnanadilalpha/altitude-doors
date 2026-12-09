@@ -51,6 +51,11 @@ export const finishesPage: PageContent = {
   eyebrow: "Finishes",
   intro:
     "Every Altitude door is finished with TruCoat premium paint, developed specifically for fiberglass surfaces. Because every painted component is fiberglass, color is perfectly matched across the entire assembly.",
+  related: [
+    { label: "Door slabs", href: "/slabs" },
+    { label: "Door frames", href: "/frame-system" },
+    { label: "Entry doors", href: "/entry-doors" },
+  ],
   sections: [
     {
       title: "Not just paint. A system.",

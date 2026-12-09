@@ -2,15 +2,20 @@ import type { PageContent } from "./types";
 
 export const productsPage: PageContent = {
   slug: "products",
-  title: "The Altitude Door System",
+  title: "Fiberglass entry door systems.",
   description:
-    "Every Altitude fiberglass door is engineered and built to perform as one complete system—frames, slabs, finishes, hardware, and glass.",
+    "Fiberglass entry door systems engineered as one assembly—fiberglass frames, door slabs, TruCoat finishes, hardware, and glass.",
+  related: [
+    { label: "Warranty coverage", href: "/warranty" },
+    { label: "For contractors", href: "/for-contractors" },
+    { label: "Entry doors", href: "/entry-doors" },
+  ],
   eyebrow: "Products",
   intro:
     "Every Altitude fiberglass door is engineered and built to perform as one complete system. Choose from a wide range of door types, glass, and finishes to suit your project.",
   sections: [
     {
-      title: "One complete system",
+      title: "Complete fiberglass entry door systems",
       body: "Altitude fiberglass entry doors deliver the beauty of wood, the strength of steel, and the longevity of a material that will endure. Every door is available in glazed or solid configurations with customizable frame depth, trim profile, finish color, hardware, and glass. One complete system, finished to the same exacting standard across every component, built to look as beautiful in year twenty as it did on day one.",
       image: {
         src: "/products/heroes/system.png",
@@ -21,39 +26,39 @@ export const productsPage: PageContent = {
       title: "System components",
       links: [
         {
-          label: "Entry Doors",
+          label: "Fiberglass entry doors",
           href: "/entry-doors",
-          body: "Where beauty and durability meet—glazed or solid, fully customizable.",
+          body: "Glazed or solid entry doors, with full customization of frame, finish, hardware, and glass.",
           image: "/products/heroes/beauty-shot.jpg",
         },
         {
-          label: "Frame System",
+          label: "Fiberglass door frames",
           href: "/frame-system",
           body: "Fiberglass frames in standard depths for direct, no-modification replacement.",
           image: "/products/frame/sill.png",
         },
         {
-          label: "Slabs",
+          label: "Fiberglass door slabs",
           href: "/slabs",
           body: "Wood warmth without warping, rotting, or maintenance.",
           image: "/products/slabs/fullvue.png",
         },
         {
-          label: "Finishes",
+          label: "Door finishes",
           href: "/finishes",
           body: "TruCoat premium paint matched across the entire assembly.",
           image: "/products/finishes/swatch.png",
         },
         {
-          label: "Hardware",
+          label: "Door hardware",
           href: "/hardware",
           body: "Stainless Lift-Off hinges standard; multipoint and smart lock upgrades.",
           image: "/products/hardware/allegro.png",
         },
         {
-          label: "Glass",
+          label: "Door glass",
           href: "/glass",
-          body: "LoE coatings, tempered safety glass, decorative films, and enclosed blinds.",
+          body: "LoE coatings, tempered safety glass, decorative films, and enclosed blinds for fiberglass entry doors.",
           image: "/products/glass/rain.jpg",
         },
       ],

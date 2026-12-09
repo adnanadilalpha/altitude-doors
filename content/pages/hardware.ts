@@ -16,6 +16,11 @@ export const hardwarePage: PageContent = {
   eyebrow: "Hardware",
   intro:
     "Every Altitude door ships with stainless steel hardware as standard. Upgrade to multipoint locking systems or smart lock technology for enhanced security and convenience.",
+  related: [
+    { label: "Entry doors", href: "/entry-doors" },
+    { label: "Warranty", href: "/warranty" },
+    { label: "For contractors", href: "/for-contractors" },
+  ],
   sections: [
     {
       title: "Stainless steel Lift-Off hinges",

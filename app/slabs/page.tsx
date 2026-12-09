@@ -4,7 +4,7 @@ import { ProductPage } from "@/components/products/ProductPage";
 import { slabsPage } from "@/content/pages";
 
 export const metadata: Metadata = {
-  title: "Fiberglass Door Slabs | Styles & Profiles",
+  title: "Fiberglass Door Slabs",
   description: slabsPage.description,
   alternates: {
     canonical: "/slabs",

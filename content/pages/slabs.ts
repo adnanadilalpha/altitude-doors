@@ -53,6 +53,12 @@ export const slabsPage: PageContent = {
   eyebrow: "Slabs",
   intro:
     "The beauty and elegance of wood without the warping, rotting, or maintenance. Altitude fiberglass slabs are built to perform for the lifetime of the home.",
+  related: [
+    { label: "Entry doors with glass", href: "/entry-doors#glazed" },
+    { label: "Door glass", href: "/glass" },
+    { label: "Finishes", href: "/finishes" },
+    { label: "Door frames", href: "/frame-system" },
+  ],
   sections: [
     {
       id: "glazed",

@@ -1,6 +1,6 @@
 export const aboutPage = {
   meta: {
-    title: "About Altitude Doors",
+    title: "Why Fiberglass Entry Doors",
     description:
       "Altitude manufactures complete fiberglass door systems in Pueblo, Colorado—frames, slabs, finishes, hardware, and glass—built on the belief that fiberglass is the superior material for entry doors.",
   },

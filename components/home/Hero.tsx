@@ -28,18 +28,28 @@ export function Hero() {
           Pueblo, Colorado · Nationwide shipping
         </p>
 
-        <h1 className="reveal reveal-delay-1 mt-3 font-heading text-[clamp(4.5rem,18vw,11rem)] leading-[0.78] font-semibold tracking-tight text-white">
+        <p
+          aria-hidden
+          className="reveal reveal-delay-1 mt-3 font-heading text-[clamp(4.5rem,18vw,11rem)] leading-[0.78] font-semibold tracking-tight text-white"
+        >
           ALTITUDE
-        </h1>
+        </p>
 
         <div className="reveal reveal-delay-2 mt-6 grid gap-8 lg:grid-cols-12 lg:items-end lg:gap-10">
           <div className="lg:col-span-7">
-            <p className="max-w-xl font-heading text-2xl leading-tight font-medium tracking-tight text-white sm:text-3xl lg:text-[2.15rem]">
-              The last entry door you install—one complete fiberglass system.
-            </p>
+            <h1 className="max-w-xl font-heading text-2xl leading-tight font-medium tracking-tight text-white sm:text-3xl lg:text-[2.15rem]">
+              The last fiberglass entry door you install—one complete system.
+            </h1>
             <p className="mt-4 max-w-md text-base leading-relaxed text-white/75 sm:text-lg">
               Frame, slab, trim, finish, hardware, and glass engineered
-              together. Lifetime warranty on frames. We respond in 24 hours.
+              together.{" "}
+              <Link
+                href="/warranty"
+                className="underline decoration-white/40 underline-offset-4 transition-colors hover:decoration-sky"
+              >
+                Lifetime warranty on frames
+              </Link>
+              . We respond in 24 hours.
             </p>
           </div>
 

@@ -4,7 +4,7 @@ import { forContractorsPage } from "@/content/pages";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "For Contractors & Dealers",
+  title: "Fiberglass Entry Doors for Contractors",
   description: forContractorsPage.description,
   path: "/for-contractors",
 });

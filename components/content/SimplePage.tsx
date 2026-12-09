@@ -15,6 +15,20 @@ export function SimplePage({ page }: { page: PageContent }) {
           <h1 className="mt-3 max-w-3xl font-heading text-4xl font-semibold tracking-tight sm:text-5xl">
             {page.title}
           </h1>
+          {page.highlights?.length ? (
+            <dl className="mt-8 grid max-w-3xl gap-x-10 gap-y-6 sm:grid-cols-2">
+              {page.highlights.map((item) => (
+                <div key={item.label}>
+                  <dt className="text-[11px] tracking-widest text-sky uppercase">
+                    {item.label}
+                  </dt>
+                  <dd className="mt-2 text-sm leading-relaxed text-white/80">
+                    {item.detail}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          ) : null}
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/70 sm:text-lg">
             {page.intro}
           </p>

@@ -31,7 +31,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return paths.map((path) => ({
     url: `${site.url}${path === "/" ? "" : path}`,
-    lastModified: new Date(),
     changeFrequency: path === "/" ? "weekly" : "monthly",
     priority:
       path === "/" ? 1 : path === "/quote" || path === "/products" ? 0.9 : 0.7,

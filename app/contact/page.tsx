@@ -4,7 +4,7 @@ import { contactPage } from "@/content/pages";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Contact Altitude Doors",
+  title: "Contact",
   description: contactPage.description,
   path: "/contact",
 });

@@ -8,6 +8,12 @@ export const frameSystemPage: PageContent = {
   eyebrow: "Frame system",
   intro:
     "Engineered from fiberglass to identical dimensions as standard door frames. We specialize in direct, no-modification replacement that installs faster and performs for decades.",
+  related: [
+    { label: "Full door system", href: "/products" },
+    { label: "Door slabs", href: "/slabs" },
+    { label: "Warranty", href: "/warranty" },
+    { label: "For contractors", href: "/for-contractors" },
+  ],
   sections: [
     {
       title: "Fiberglass door frames",

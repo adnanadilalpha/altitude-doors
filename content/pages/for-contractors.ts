@@ -5,7 +5,7 @@ export const contractorBenefits = [
   },
   {
     title: "Complete system",
-    body: "Frame, slab, trim, hardware, and glass shipped as one matched assembly.",
+    body: "A coordinated assembly: fiberglass frames and slabs, matched trim, hardware, and glazing.",
   },
   {
     title: "Reliable delivery",
@@ -40,14 +40,37 @@ export const contractorSteps = [
   },
 ] as const;
 
+export const contractorSpecs = [
+  {
+    label: "Frame depths",
+    value: "4 9/16″ and 6 9/16″, identical to standard frames",
+    href: "/frame-system",
+  },
+  {
+    label: "Sill",
+    value: "1 1/2″ high-performance anodized aluminum",
+    href: "/frame-system",
+  },
+  {
+    label: "The assembly",
+    value: "Fiberglass frames and slabs, matched trim, hardware, and glazing",
+    href: "/products",
+  },
+  {
+    label: "Coverage",
+    value: "Lifetime frame for the original homeowner. 20-year slab.",
+    href: "/warranty",
+  },
+] as const;
+
 export const forContractorsPage = {
   slug: "for-contractors",
-  title: "Built for the job site.",
+  title: "Fiberglass door systems for the job site.",
   description:
-    "Altitude fiberglass door systems for builders and contractors—standard dimensions, matched assemblies, and shipping from Pueblo, Colorado.",
+    "Fiberglass entry door systems for contractors and builders. Trade quotes within 24 hours, standard frame depths, and shipping from Pueblo, Colorado.",
   eyebrow: "For contractors",
   intro:
-    "Standard dimensions, matched assemblies, and shipping from Pueblo that keeps crews moving. Spec once—install clean.",
+    "Trade quotes within 24 hours. Standard frame depths, matched assemblies, and shipping from Pueblo, Colorado.",
   heroImage: {
     src: "/home/feature-3.png",
     alt: "Precision-built Altitude fiberglass door components",

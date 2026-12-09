@@ -4,7 +4,7 @@ import { frameSystemPage } from "@/content/pages";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Fiberglass Door Frame System",
+  title: "Fiberglass Door Frames",
   description: frameSystemPage.description,
   path: "/frame-system",
 });

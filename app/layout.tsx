@@ -28,11 +28,12 @@ const barlowCondensed = Barlow_Condensed({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Altitude Doors | Fiberglass Door Systems in Pueblo, Colorado",
+    default:
+      "Fiberglass Entry Doors & Complete Door Systems | Altitude Doors",
     template: "%s | Altitude Doors",
   },
   description:
-    "Altitude Doors manufactures premium fiberglass entry door systems in Pueblo, Colorado—complete fiberglass frames, slabs, TruCoat finishes, hardware, and glass with nationwide shipping.",
+    "Premium fiberglass entry doors with complete door systems—fiberglass frames, slabs, TruCoat finishes, glass, and hardware. Built in Pueblo, Colorado for homeowners, builders, and dealers.",
   keywords: [
     "fiberglass entry doors",
     "fiberglass door system",
@@ -45,9 +46,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: site.url,
     siteName: site.name,
-    title: "Altitude Doors | Fiberglass Door Systems in Pueblo, Colorado",
+    title:
+      "Fiberglass Entry Doors & Complete Door Systems | Altitude Doors",
     description:
-      "Premium fiberglass door systems engineered as one complete assembly. Built in Pueblo, Colorado. Lifetime warranty on frames.",
+      "Premium fiberglass entry doors with complete door systems—fiberglass frames, slabs, TruCoat finishes, glass, and hardware. Built in Pueblo, Colorado.",
     images: [
       {
         url: "/home/hero-entry.jpg",
@@ -59,9 +61,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Altitude Doors | Fiberglass Door Systems",
+    title: "Fiberglass Entry Doors & Complete Door Systems | Altitude Doors",
     description:
-      "Complete fiberglass door systems manufactured in Pueblo, Colorado.",
+      "Premium fiberglass entry doors with complete door systems, manufactured in Pueblo, Colorado.",
     images: ["/home/hero-entry.jpg"],
   },
   robots: {
@@ -83,7 +85,7 @@ export const metadata: Metadata = {
 
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": ["Organization", "LocalBusiness"],
+  "@type": ["Organization", "LocalBusiness", "Manufacturer"],
   name: site.name,
   url: site.url,
   telephone: site.phone,

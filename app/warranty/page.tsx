@@ -4,7 +4,7 @@ import { warrantyPage } from "@/content/pages";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Limited Warranty",
+  title: "Fiberglass Door Warranty",
   description: warrantyPage.description,
   path: "/warranty",
 });

@@ -4,7 +4,7 @@ import { productsPage } from "@/content/pages";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Fiberglass Door System Overview",
+  title: "Fiberglass Entry Door Systems",
   description: productsPage.description,
   path: "/products",
 });

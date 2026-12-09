@@ -27,10 +27,15 @@ export const glassPage: PageContent = {
   slug: "glass",
   title: "Glass options tailored to your project.",
   description:
-    "Altitude glass options for light, privacy, and curb appeal—LoE coatings, tempered safety glass, decorative films, and enclosed blinds.",
+    "Glass for fiberglass entry doors—LoE coatings, tempered safety glass, decorative films, and enclosed blinds, direct-glazed into the slab.",
   eyebrow: "Glass",
   intro:
     "The glass shapes your entryway’s light, privacy, and curb appeal. Altitude works with you to specify the exact glass style and security for your entry door.",
+  related: [
+    { label: "Entry doors with glass", href: "/entry-doors#glazed" },
+    { label: "Door slabs", href: "/slabs" },
+    { label: "Finishes", href: "/finishes" },
+  ],
   sections: [
     {
       title: "Standard glazing",

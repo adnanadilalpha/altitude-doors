@@ -12,6 +12,27 @@ import type { PageContent } from "@/content/pages/types";
 import { productHeroImages } from "@/content/pages/product-nav";
 import { site } from "@/content/site";
 
+function breadcrumbJsonLd(page: PageContent) {
+  const crumbs = [
+    { name: "Home", path: "/" },
+    { name: "Products", path: "/products" },
+    ...(page.slug === "products"
+      ? []
+      : [{ name: page.title.replace(/\.$/, ""), path: `/${page.slug}` }]),
+  ];
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: crumbs.map((crumb, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: crumb.name,
+      item: `${site.url}${crumb.path === "/" ? "" : crumb.path}`,
+    })),
+  };
+}
+
 export function ProductPage({
   page,
   initialSlabSlug = null,
@@ -27,6 +48,12 @@ export function ProductPage({
 
   return (
     <div className="bg-paper pt-16 sm:pt-18">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breadcrumbJsonLd(page)),
+        }}
+      />
       <ProductSystemNav current={`/${page.slug}`} />
 
       <section className="relative isolate overflow-hidden bg-slate-deep text-white">
@@ -273,6 +300,28 @@ export function ProductPage({
           );
         })}
       </div>
+
+      {page.related?.length ? (
+        <nav aria-label="Related pages" className="border-t border-line bg-paper">
+          <div className="mx-auto flex max-w-295 flex-col gap-4 px-5 py-8 sm:flex-row sm:items-center sm:px-8">
+            <p className="shrink-0 text-[11px] tracking-widest text-muted uppercase">
+              Also see
+            </p>
+            <ul className="flex flex-wrap gap-x-6 gap-y-2">
+              {page.related.map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    className="text-sm font-medium text-slate-deep underline decoration-line underline-offset-4 transition-colors hover:text-sky-deep hover:decoration-sky"
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </nav>
+      ) : null}
 
       <ProductClose />
     </div>

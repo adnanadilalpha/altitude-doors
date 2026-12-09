@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import {
   contractorBenefits,
+  contractorSpecs,
   contractorSteps,
   forContractorsPage,
 } from "@/content/pages/for-contractors";
@@ -106,8 +107,9 @@ export function ContractorsPage() {
               Built for the way you work
             </h2>
             <p className="mt-5 max-w-md text-base leading-relaxed text-muted sm:text-lg">
-              Every door is engineered as one complete fiberglass system—so
-              installs stay predictable and callbacks stay rare.
+              A coordinated system with fiberglass frames and slabs, matched
+              trim, hardware, and glazing—so installs stay predictable and
+              callbacks stay rare.
             </p>
           </div>
           <div className="lg:col-span-7">
@@ -127,6 +129,36 @@ export function ContractorsPage() {
               ))}
             </ul>
           </div>
+        </div>
+      </section>
+
+      <section className="border-b border-line/80 bg-chalk">
+        <div className="mx-auto max-w-295 px-5 py-14 sm:px-8 sm:py-20 lg:py-24">
+          <div className="max-w-2xl">
+            <p className="text-[11px] tracking-widest text-muted uppercase">
+              Specs
+            </p>
+            <h2 className="mt-3 font-heading text-[clamp(1.85rem,3.5vw,2.75rem)] leading-[0.98] font-semibold tracking-tight text-slate-deep text-balance">
+              Standard frame dimensions and coverage
+            </h2>
+          </div>
+          <ul className="mt-10 border-t border-line">
+            {contractorSpecs.map((item) => (
+              <li key={item.label} className="border-b border-line">
+                <Link
+                  href={item.href}
+                  className="grid gap-2 py-5 transition-colors hover:text-sky-deep sm:grid-cols-12 sm:gap-6"
+                >
+                  <span className="font-heading text-xl font-semibold tracking-tight text-slate-deep sm:col-span-4">
+                    {item.label}
+                  </span>
+                  <span className="text-sm leading-relaxed text-muted sm:col-span-8 sm:text-[15px]">
+                    {item.value}
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

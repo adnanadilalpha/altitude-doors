@@ -8,6 +8,12 @@ export const entryDoorsPage: PageContent = {
   eyebrow: "Entry doors",
   intro:
     "Built where beauty and durability meet. Available in glazed and solid configurations with full customization of frame, finish, hardware, and glass.",
+  related: [
+    { label: "Fiberglass door frames", href: "/frame-system" },
+    { label: "Door slabs", href: "/slabs" },
+    { label: "Door glass", href: "/glass" },
+    { label: "Warranty", href: "/warranty" },
+  ],
   sections: [
     {
       body: "Altitude fiberglass entry doors deliver the beauty of wood, the strength of steel, and the longevity of a material that simply does not fail. Every door is available in glazed or solid configurations with full customization of frame depth, trim profile, finish color, hardware, and glass. One complete system, finished to the same exacting standard across every component, built to look as beautiful in year twenty as it did on day one.",
@@ -17,7 +23,8 @@ export const entryDoorsPage: PageContent = {
       },
     },
     {
-      title: "Glazed",
+      id: "glazed",
+      title: "Fiberglass entry doors with glass",
       body: "Bring natural light and visual depth to any entryway. Glazed entry doors are available with the full range of Altitude glass options including LoE coatings, decorative glass, and enclosed blinds between the glass.",
       image: {
         src: "/products/slabs/fullvue.png",

@@ -16,7 +16,7 @@ export function pageMetadata({
     : undefined;
 
   return {
-    title,
+    title: absoluteTitle ? { absolute: absoluteTitle } : title,
     description,
     alternates: {
       canonical: path,

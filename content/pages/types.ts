@@ -19,5 +19,7 @@ export type PageContent = {
   description: string;
   eyebrow?: string;
   intro: string;
+  highlights?: { label: string; detail: string }[];
+  related?: { label: string; href: string }[];
   sections: ContentSection[];
 };

@@ -4,8 +4,29 @@ export const warrantyPage: PageContent = {
   slug: "warranty",
   title: "Altitude Doors Limited Warranty",
   description:
-    "Altitude Doors limited warranty covering fiberglass frames, slabs, finishes, glass, and hardware for residential installations.",
+    "Lifetime fiberglass frame coverage for the original homeowner, 20-year slab coverage, 10-year factory finish, and separate hardware coverage.",
   eyebrow: "Warranty",
+  highlights: [
+    {
+      label: "Fiberglass frame",
+      detail:
+        "Lifetime for the original homeowner. Converts to 20 years after one transfer.",
+    },
+    {
+      label: "Door slab",
+      detail:
+        "20 years against shrink, warp, split, crack, and delamination.",
+    },
+    {
+      label: "Factory finish",
+      detail: "10 years against flaking, checking, blistering, and peeling.",
+    },
+    {
+      label: "Hardware",
+      detail:
+        "10 years on mechanical hardware. 2 years on electronic and smart-lock hardware.",
+    },
+  ],
   intro:
     "Altitude Doors, LLC (“Altitude Doors”) provides this Limited Warranty to the Warranty Holder for the products identified below (“Products”) when used in a residential dwelling. This Limited Warranty sets forth the Warranty Holder’s sole and exclusive remedy and is subject in its entirety to the terms, durations, and exclusions below.",
   sections: [

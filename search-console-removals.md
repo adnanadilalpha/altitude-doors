@@ -60,14 +60,16 @@ Also submit apex variants if GSC lists `https://altitudedoors.com/...`.
 | `/glazed/` `/solid/` `/installation/` | `/entry-doors` |
 | `/frame-old/` | `/frame-system` |
 | `/sliding-glass/` | `/glass` |
-| `/four-panel-shaker/` `/two-panel-shaker/` `/slabs/modern-old/` | `/slabs` |
-| `/slabs-old/...` | `/slabs` |
+| `/four-panel-shaker/` `/two-panel-shaker/` `/slabs/modern-old/` | `/slabs` (via `proxy.ts`, one hop) |
+| `/vistavue/` `/fullvue/` `/solovue/` (and other root slab slugs) | `/slabs?slab=…` (via `proxy.ts`) |
+| `/slabs-old/...` | `/slabs` (via `proxy.ts`) |
 | `/build-your-door-new-2026/` | `/quote` |
 | `/dealer-locator/` `/fabricator-partnership/` | `/for-contractors` |
 | `/fiberglass-door-manfuacturer-colorado/` | `/` |
 | `/testimonial/{real-post}/` | `/about` |
 | `/testimonial-category/...` | `/about` |
-| `/slabs/{slug}/` | `/slabs?slab={slug}` |
+| `/slabs/{known-slug}/` | `/slabs?slab={slug}` (via `proxy.ts`) |
+| `/slabs/{unknown-slug}/` e.g. modern, modernv2, 123-2 | `/slabs` (via `proxy.ts`) |
 
 ## Note on WordPress probe URLs (403)
 

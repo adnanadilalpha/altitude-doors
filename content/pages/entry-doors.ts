@@ -13,6 +13,7 @@ export const entryDoorsPage: PageContent = {
     { label: "Door slabs", href: "/slabs" },
     { label: "Door glass", href: "/glass" },
     { label: "Warranty", href: "/warranty" },
+    { label: "Denver entry doors", href: "/fiberglass-entry-doors-denver" },
   ],
   sections: [
     {

@@ -8,6 +8,7 @@ export const productsPage: PageContent = {
   related: [
     { label: "Warranty coverage", href: "/warranty" },
     { label: "For contractors", href: "/for-contractors" },
+    { label: "Denver entry doors", href: "/fiberglass-entry-doors-denver" },
     { label: "Entry doors", href: "/entry-doors" },
   ],
   eyebrow: "Products",

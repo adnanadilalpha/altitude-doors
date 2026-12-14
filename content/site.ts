@@ -62,6 +62,7 @@ export const nav = [
 export const footerLinks = [
   { label: "About", href: "/about" },
   { label: "For Contractors", href: "/for-contractors" },
+  { label: "Denver entry doors", href: "/fiberglass-entry-doors-denver" },
   { label: "Contact", href: "/contact" },
   { label: "Warranty", href: "/warranty" },
   { label: "Privacy Policy", href: "/privacy-policy" },

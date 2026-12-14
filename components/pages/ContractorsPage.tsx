@@ -175,18 +175,32 @@ export function ContractorsPage() {
               Frame depths match standard openings. Finishes, hardware, and
               glass land as one TruCoat-matched unit—ready for the crew.
             </p>
-            <Link
-              href="/products"
-              className="group mt-8 inline-flex items-center text-[13px] font-medium tracking-wide text-slate-deep transition-colors hover:text-sky-deep"
-            >
-              See the system
-              <span
-                aria-hidden
-                className="ml-2 transition-transform group-hover:translate-x-0.5"
+            <div className="mt-8 flex flex-col items-start gap-4">
+              <Link
+                href="/products"
+                className="group inline-flex items-center text-[13px] font-medium tracking-wide text-slate-deep transition-colors hover:text-sky-deep"
               >
-                →
-              </span>
-            </Link>
+                See the system
+                <span
+                  aria-hidden
+                  className="ml-2 transition-transform group-hover:translate-x-0.5"
+                >
+                  →
+                </span>
+              </Link>
+              <Link
+                href="/fiberglass-entry-doors-denver"
+                className="group inline-flex items-center text-[13px] font-medium tracking-wide text-slate-deep transition-colors hover:text-sky-deep"
+              >
+                Shipping to Denver
+                <span
+                  aria-hidden
+                  className="ml-2 transition-transform group-hover:translate-x-0.5"
+                >
+                  →
+                </span>
+              </Link>
+            </div>
           </div>
           <div className="lg:order-1 lg:col-span-7">
             <div className="relative aspect-4/3 overflow-hidden bg-mist">

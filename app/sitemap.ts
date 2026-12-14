@@ -11,6 +11,7 @@ const staticRoutes: string[] = [
   "/hardware",
   "/glass",
   "/for-contractors",
+  "/fiberglass-entry-doors-denver",
   "/about",
   "/contact",
   "/quote",

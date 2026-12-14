@@ -14,6 +14,9 @@ function permanentRedirects(
 }
 
 const nextConfig: NextConfig = {
+  // Disable Next's built-in /:path+/ → /:path+ redirect (it runs before
+  // proxy.ts and creates chains). proxy.ts handles slash forms in one hop.
+  skipTrailingSlashRedirect: true,
   experimental: {
     agentFeedback: true,
   },
@@ -31,6 +34,7 @@ const nextConfig: NextConfig = {
     return [
       ...permanentRedirects([
         // Agreed merges / aliases → live pages
+        // (slab / root product / slabs-old redirects live in proxy.ts for one-hop)
         { source: "/why-fiberglass", destination: "/about" },
         { source: "/gallery", destination: "/products" },
         { source: "/technical-library", destination: "/frame-system" },
@@ -40,9 +44,6 @@ const nextConfig: NextConfig = {
         { source: "/installation", destination: "/entry-doors" },
         { source: "/frame-old", destination: "/frame-system" },
         { source: "/sliding-glass", destination: "/glass" },
-        { source: "/four-panel-shaker", destination: "/slabs" },
-        { source: "/two-panel-shaker", destination: "/slabs" },
-        { source: "/slabs/modern-old", destination: "/slabs" },
         { source: "/build-your-door-new-2026", destination: "/quote" },
         { source: "/dealer-locator", destination: "/for-contractors" },
         { source: "/fabricator-partnership", destination: "/for-contractors" },
@@ -69,22 +70,15 @@ const nextConfig: NextConfig = {
         { source: "/testimonial/dave-p", destination: "/about" },
       ]),
 
-      // Wildcard old paths
-      {
-        source: "/slabs-old/:path*",
-        destination: "/slabs",
-        permanent: true,
-      },
+      // Wildcard: both slash forms so Next does not strip first
       {
         source: "/testimonial-category/:path*",
         destination: "/about",
         permanent: true,
       },
-
-      // Indexed slab URLs → query on /slabs until dedicated slug pages exist
       {
-        source: "/slabs/:slug",
-        destination: "/slabs?slab=:slug",
+        source: "/testimonial-category/:path*/",
+        destination: "/about",
         permanent: true,
       },
     ];

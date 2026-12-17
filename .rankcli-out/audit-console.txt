@@ -1,0 +1,350 @@
+- Discovering pages...
+✔ Discovered 15 pages to audit via the sitemap (Next.js)
+- Auditing 15 pages...
+
+🔍 Running comprehensive SEO audit on https://www.altitudedoors.com...
+
+📋 Phase 1: Crawlability checks + page fetch (parallel)...
+
+🔍 Running comprehensive SEO audit on https://www.altitudedoors.com/products...
+
+📋 Phase 1: Crawlability checks + page fetch (parallel)...
+
+🔍 Running comprehensive SEO audit on https://www.altitudedoors.com/about...
+
+📋 Phase 1: Crawlability checks + page fetch (parallel)...
+
+🔍 Running comprehensive SEO audit on https://www.altitudedoors.com/contact...
+
+📋 Phase 1: Crawlability checks + page fetch (parallel)...
+
+🔍 Running comprehensive SEO audit on https://www.altitudedoors.com/entry-doors...
+
+📋 Phase 1: Crawlability checks + page fetch (parallel)...
+
+🔍 Running comprehensive SEO audit on https://www.altitudedoors.com/frame-system...
+
+📋 Phase 1: Crawlability checks + page fetch (parallel)...
+
+🔍 Running comprehensive SEO audit on https://www.altitudedoors.com/slabs...
+
+📋 Phase 1: Crawlability checks + page fetch (parallel)...
+
+🔍 Running comprehensive SEO audit on https://www.altitudedoors.com/finishes...
+
+📋 Phase 1: Crawlability checks + page fetch (parallel)...
+
+🔍 Running comprehensive SEO audit on https://www.altitudedoors.com/hardware...
+
+📋 Phase 1: Crawlability checks + page fetch (parallel)...
+
+🔍 Running comprehensive SEO audit on https://www.altitudedoors.com/glass...
+
+📋 Phase 1: Crawlability checks + page fetch (parallel)...
+
+🔍 Running comprehensive SEO audit on https://www.altitudedoors.com/for-contractors...
+
+📋 Phase 1: Crawlability checks + page fetch (parallel)...
+
+🔍 Running comprehensive SEO audit on https://www.altitudedoors.com/fiberglass-entry-doors-denver...
+
+📋 Phase 1: Crawlability checks + page fetch (parallel)...
+
+🔍 Running comprehensive SEO audit on https://www.altitudedoors.com/quote...
+
+📋 Phase 1: Crawlability checks + page fetch (parallel)...
+
+🔍 Running comprehensive SEO audit on https://www.altitudedoors.com/warranty...
+
+📋 Phase 1: Crawlability checks + page fetch (parallel)...
+
+🔍 Running comprehensive SEO audit on https://www.altitudedoors.com/privacy-policy...
+
+📋 Phase 1: Crawlability checks + page fetch (parallel)...
+📝 Phase 2: Running HTML checks...
+🔗 Phase 3: Running async checks (parallel)...
+📝 Phase 2: Running HTML checks...
+🔗 Phase 3: Running async checks (parallel)...
+📝 Phase 2: Running HTML checks...
+🔗 Phase 3: Running async checks (parallel)...
+📝 Phase 2: Running HTML checks...
+🔗 Phase 3: Running async checks (parallel)...
+📝 Phase 2: Running HTML checks...
+🔗 Phase 3: Running async checks (parallel)...
+📝 Phase 2: Running HTML checks...
+🔗 Phase 3: Running async checks (parallel)...
+📝 Phase 2: Running HTML checks...
+🔗 Phase 3: Running async checks (parallel)...
+📝 Phase 2: Running HTML checks...
+🔗 Phase 3: Running async checks (parallel)...
+📝 Phase 2: Running HTML checks...
+🔗 Phase 3: Running async checks (parallel)...
+📝 Phase 2: Running HTML checks...
+🔗 Phase 3: Running async checks (parallel)...
+📝 Phase 2: Running HTML checks...
+🔗 Phase 3: Running async checks (parallel)...
+📝 Phase 2: Running HTML checks...
+🔗 Phase 3: Running async checks (parallel)...
+📝 Phase 2: Running HTML checks...
+🔗 Phase 3: Running async checks (parallel)...
+📝 Phase 2: Running HTML checks...
+🔗 Phase 3: Running async checks (parallel)...
+📝 Phase 2: Running HTML checks...
+🔗 Phase 3: Running async checks (parallel)...
+Links failed: Error: Links timed out
+    at Timeout.<anonymous> (/private/tmp/rankcli-run/node_modules/@rankcli/agent-runtime/dist/index.js:24503:39)
+    at listOnTimeout (node:internal/timers:585:17)
+    at process.processTimers (node:internal/timers:521:7)
+Images failed: Error: Images timed out
+    at Timeout.<anonymous> (/private/tmp/rankcli-run/node_modules/@rankcli/agent-runtime/dist/index.js:24503:39)
+    at listOnTimeout (node:internal/timers:585:17)
+    at process.processTimers (node:internal/timers:521:7)
+
+✅ Audit complete!
+
+Links failed: Error: Links timed out
+    at Timeout.<anonymous> (/private/tmp/rankcli-run/node_modules/@rankcli/agent-runtime/dist/index.js:24503:39)
+    at listOnTimeout (node:internal/timers:585:17)
+    at process.processTimers (node:internal/timers:521:7)
+
+✅ Audit complete!
+
+Links failed: Error: Links timed out
+    at Timeout.<anonymous> (/private/tmp/rankcli-run/node_modules/@rankcli/agent-runtime/dist/index.js:24503:39)
+    at listOnTimeout (node:internal/timers:585:17)
+    at process.processTimers (node:internal/timers:521:7)
+
+✅ Audit complete!
+
+Links failed: Error: Links timed out
+    at Timeout.<anonymous> (/private/tmp/rankcli-run/node_modules/@rankcli/agent-runtime/dist/index.js:24503:39)
+    at listOnTimeout (node:internal/timers:585:17)
+    at process.processTimers (node:internal/timers:521:7)
+
+✅ Audit complete!
+
+Links failed: Error: Links timed out
+    at Timeout.<anonymous> (/private/tmp/rankcli-run/node_modules/@rankcli/agent-runtime/dist/index.js:24503:39)
+    at listOnTimeout (node:internal/timers:585:17)
+    at process.processTimers (node:internal/timers:521:7)
+
+✅ Audit complete!
+
+Links failed: Error: Links timed out
+    at Timeout.<anonymous> (/private/tmp/rankcli-run/node_modules/@rankcli/agent-runtime/dist/index.js:24503:39)
+    at listOnTimeout (node:internal/timers:585:17)
+    at process.processTimers (node:internal/timers:521:7)
+Images failed: Error: Images timed out
+    at Timeout.<anonymous> (/private/tmp/rankcli-run/node_modules/@rankcli/agent-runtime/dist/index.js:24503:39)
+    at listOnTimeout (node:internal/timers:585:17)
+    at process.processTimers (node:internal/timers:521:7)
+
+✅ Audit complete!
+
+Links failed: Error: Links timed out
+    at Timeout.<anonymous> (/private/tmp/rankcli-run/node_modules/@rankcli/agent-runtime/dist/index.js:24503:39)
+    at listOnTimeout (node:internal/timers:585:17)
+    at process.processTimers (node:internal/timers:521:7)
+Images failed: Error: Images timed out
+    at Timeout.<anonymous> (/private/tmp/rankcli-run/node_modules/@rankcli/agent-runtime/dist/index.js:24503:39)
+    at listOnTimeout (node:internal/timers:585:17)
+    at process.processTimers (node:internal/timers:521:7)
+
+✅ Audit complete!
+
+Links failed: Error: Links timed out
+    at Timeout.<anonymous> (/private/tmp/rankcli-run/node_modules/@rankcli/agent-runtime/dist/index.js:24503:39)
+    at listOnTimeout (node:internal/timers:585:17)
+    at process.processTimers (node:internal/timers:521:7)
+
+✅ Audit complete!
+
+Links failed: Error: Links timed out
+    at Timeout.<anonymous> (/private/tmp/rankcli-run/node_modules/@rankcli/agent-runtime/dist/index.js:24503:39)
+    at listOnTimeout (node:internal/timers:585:17)
+    at process.processTimers (node:internal/timers:521:7)
+Responsive CSS failed: Error: Responsive CSS timed out
+    at Timeout.<anonymous> (/private/tmp/rankcli-run/node_modules/@rankcli/agent-runtime/dist/index.js:24503:39)
+    at listOnTimeout (node:internal/timers:585:17)
+    at process.processTimers (node:internal/timers:521:7)
+
+✅ Audit complete!
+
+
+✅ Audit complete!
+
+Images failed: Error: Images timed out
+    at Timeout.<anonymous> (/private/tmp/rankcli-run/node_modules/@rankcli/agent-runtime/dist/index.js:24503:39)
+    at listOnTimeout (node:internal/timers:585:17)
+    at process.processTimers (node:internal/timers:521:7)
+Responsive CSS failed: Error: Responsive CSS timed out
+    at Timeout.<anonymous> (/private/tmp/rankcli-run/node_modules/@rankcli/agent-runtime/dist/index.js:24503:39)
+    at listOnTimeout (node:internal/timers:585:17)
+    at process.processTimers (node:internal/timers:521:7)
+
+✅ Audit complete!
+
+
+✅ Audit complete!
+
+
+✅ Audit complete!
+
+Responsive CSS failed: Error: Responsive CSS timed out
+    at Timeout.<anonymous> (/private/tmp/rankcli-run/node_modules/@rankcli/agent-runtime/dist/index.js:24503:39)
+    at listOnTimeout (node:internal/timers:585:17)
+    at process.processTimers (node:internal/timers:521:7)
+
+✅ Audit complete!
+
+
+✅ Audit complete!
+
+✔ Audited 15/15 pages in 15570ms
+
+════════════════════════════════════════════════════════════
+  SEO AUDIT REPORT: https://www.altitudedoors.com
+════════════════════════════════════════════════════════════
+
+  Score: 85/100
+  Pages audited: 15 (from the sitemap)
+  Issues found: 59
+  Time: 17524ms
+  Framework: Next.js
+
+  Health Scores:
+    Crawlability:  ██████████████████░░ 90%
+    On-Page:       ████████████████░░░░ 78%
+    Content:       ██████████████████░░ 91%
+    Performance:   ██████████░░░░░░░░░░ 48%
+    Security:      █████████████░░░░░░░ 65%
+    Local SEO:     ████████████████████ 100%
+    AI Readiness:  ███████████████████░ 96%
+                   hygiene on evidence-backed levers; not a citation predictor
+
+  Issues by Severity:
+    ● Errors:   1
+    ● Warnings: 16
+    ● Notices:  42
+
+  Errors (1):
+    ✗ Excessive number of page resources  PAGE_RESOURCES_EXCESSIVE
+      affects 5 pages
+
+  Warnings (16):
+    ! Title tag too long  TITLE_TOO_LONG
+    ! Render-blocking resources detected  RENDER_BLOCKING_RESOURCES
+      affects 15 pages
+    ! Missing entity schema (Organization/Person/Product)  NO_ENTITY_SCHEMA
+      affects 15 pages
+    ! High number of page resources  PAGE_RESOURCES_HIGH
+      affects 5 pages
+    ! Slow Time to First Byte (TTFB)  SLOW_TTFB
+      affects 14 pages
+    ! Missing Open Graph image  OG_IMAGE_MISSING
+      affects 14 pages
+    ! Image file too large  IMG_TOO_LARGE
+      affects 6 pages
+    ! Slow page load time  SLOW_PAGE
+      affects 11 pages
+    ! Top keywords not in title  NO_KEYWORDS_IN_TITLE
+      affects 5 pages
+    ! Primary keyword not in first paragraph  FIRST_PARA_NO_KEYWORD
+      affects 4 pages
+    ! Statistics without source citations  AI_UNCITED_STATISTICS
+    ! Title tag too short  TITLE_TOO_SHORT
+    ! Title and H1 target different keywords  TITLE_H1_KEYWORD_MISMATCH
+      affects 2 pages
+    ! Multiple H1 headings  H1_MULTIPLE
+    ! Potential keyword stuffing detected  KEYWORD_STUFFING
+      affects 2 pages
+    ! Duplicate H1 tags on page  INTERNAL_CANNIBALIZATION_SIGNAL
+
+  Notices (42):
+    i Sitemap missing lastmod dates  SITEMAP_LASTMOD_MISSING
+    i Missing Open Graph type  OG_TYPE_MISSING
+      affects 15 pages
+    i Meta description will be truncated in SERP  META_DESC_TRUNCATED_SERP
+      affects 10 pages
+    i No social profile links found  SOCIAL_PROFILES_NOT_LINKED
+      affects 15 pages
+    i Hero image not preloaded  HERO_IMAGE_NOT_PRELOADED
+      affects 15 pages
+    i Missing Organization schema  NO_ORGANIZATION_SCHEMA
+      affects 15 pages
+    i Commercial content without trust signals  COMMERCIAL_NO_TRUST_BADGES
+      affects 13 pages
+    i Not using modern image formats (WebP/AVIF)  NO_MODERN_IMAGE_FORMATS
+      affects 15 pages
+    i Above-fold images have lazy loading  HERO_IMAGE_LAZY
+      affects 15 pages
+    i No testimonials or reviews found  NO_SOCIAL_PROOF
+      affects 15 pages
+    i No reputable sources cited  AI_NO_REPUTABLE_CITATIONS
+      affects 15 pages
+    i Questions lack direct, quotable answers  AI_INDIRECT_ANSWERS
+      affects 10 pages
+    i No author expertise signals  AI_NO_AUTHOR_EXPERTISE
+      affects 10 pages
+    i Consider using CSS aspect-ratio for images  IMAGES_NO_ASPECT_RATIO
+      affects 15 pages
+    i Open Graph image too small  OG_IMAGE_TOO_SMALL
+      affects 4 pages
+    i Open Graph image wrong aspect ratio  OG_IMAGE_WRONG_DIMENSIONS
+      affects 4 pages
+    i Missing Content-Security-Policy header  CSP_MISSING
+      affects 15 pages
+    i Missing X-Frame-Options header  X_FRAME_OPTIONS_MISSING
+      affects 15 pages
+    i Missing X-Content-Type-Options header  X_CONTENT_TYPE_OPTIONS_MISSING
+      affects 15 pages
+    i Missing Referrer-Policy header  REFERRER_POLICY_MISSING
+      affects 15 pages
+    i Missing Permissions-Policy header  PERMISSIONS_POLICY_MISSING
+      affects 15 pages
+    i No llms.txt  LLMS_TXT_MISSING
+    i No Last-Modified header  NO_LAST_MODIFIED
+      affects 15 pages
+    i Missing DMARC record  DMARC_MISSING
+      affects 15 pages
+    i Email addresses in plain text  PLAINTEXT_EMAIL
+      affects 15 pages
+    i IndexNow not implemented  INDEXNOW_NOT_IMPLEMENTED
+      affects 15 pages
+    i Missing Twitter Card image  TWITTER_IMAGE_MISSING
+      affects 11 pages
+    i Commercial page without lead capture form  COMMERCIAL_NO_FORM
+      affects 3 pages
+    i No breadcrumb navigation detected  NO_BREADCRUMBS
+      affects 14 pages
+    i Service page lacks interactive tools  NO_INTERACTIVE_TOOLS
+    i Procedural content without numbered steps  AI_NO_NUMBERED_STEPS
+      affects 7 pages
+    i Image missing dimensions  IMG_NO_DIMENSIONS
+      affects 11 pages
+    i Meta description too long  META_DESC_TOO_LONG
+    i Top keywords not in H1  NO_KEYWORDS_IN_H1
+      affects 6 pages
+    i Content at risk of AI overview displacement  TOFU_AI_OVERVIEW_RISK
+    i Entity name not consistently used  LOW_ENTITY_CONSISTENCY
+    i Comparison content without a table  AI_NO_COMPARISON_TABLE
+    i Meta description too short  META_DESC_TOO_SHORT
+      affects 4 pages
+    i Missing Open Graph URL  OG_URL_MISSING
+    i Long content lacks table of contents  LONG_CONTENT_NO_TOC
+      affects 2 pages
+    i Missing cache validators (ETag/Last-Modified)  CACHING_NO_VALIDATORS
+    i Content structure not optimized for AI parsing  AI_LOW_STRUCTURE_SCORE
+
+  Description, impact and fix for each issue: rankcli audit -u https://www.altitudedoors.com -o json
+
+════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  🚀 Keep this site audited, free
+  A free account audits one site weekly, keeps the history and
+  emails you a weekly report.
+
+  → rankcli login
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+

@@ -1,0 +1,1562 @@
+{
+  "url": "https://www.altitudedoors.com",
+  "timestamp": "2026-12-17T10:33:14.847Z",
+  "cliVersion": "0.0.60",
+  "score": 85,
+  "pagesAudited": 15,
+  "pages": [
+    {
+      "url": "https://www.altitudedoors.com",
+      "score": 85,
+      "errors": 0,
+      "warnings": 5,
+      "notices": 27,
+      "depth": 0
+    },
+    {
+      "url": "https://www.altitudedoors.com/products",
+      "score": 82,
+      "errors": 1,
+      "warnings": 3,
+      "notices": 30,
+      "depth": 1
+    },
+    {
+      "url": "https://www.altitudedoors.com/about",
+      "score": 77,
+      "errors": 1,
+      "warnings": 7,
+      "notices": 32,
+      "depth": 1
+    },
+    {
+      "url": "https://www.altitudedoors.com/contact",
+      "score": 81,
+      "errors": 0,
+      "warnings": 7,
+      "notices": 27,
+      "depth": 1
+    },
+    {
+      "url": "https://www.altitudedoors.com/entry-doors",
+      "score": 83,
+      "errors": 0,
+      "warnings": 6,
+      "notices": 27,
+      "depth": 1
+    },
+    {
+      "url": "https://www.altitudedoors.com/frame-system",
+      "score": 84,
+      "errors": 0,
+      "warnings": 5,
+      "notices": 27,
+      "depth": 1
+    },
+    {
+      "url": "https://www.altitudedoors.com/slabs",
+      "score": 75,
+      "errors": 1,
+      "warnings": 8,
+      "notices": 33,
+      "depth": 1
+    },
+    {
+      "url": "https://www.altitudedoors.com/finishes",
+      "score": 81,
+      "errors": 1,
+      "warnings": 4,
+      "notices": 27,
+      "depth": 1
+    },
+    {
+      "url": "https://www.altitudedoors.com/hardware",
+      "score": 81,
+      "errors": 0,
+      "warnings": 7,
+      "notices": 28,
+      "depth": 1
+    },
+    {
+      "url": "https://www.altitudedoors.com/glass",
+      "score": 82,
+      "errors": 1,
+      "warnings": 4,
+      "notices": 28,
+      "depth": 1
+    },
+    {
+      "url": "https://www.altitudedoors.com/for-contractors",
+      "score": 83,
+      "errors": 0,
+      "warnings": 6,
+      "notices": 28,
+      "depth": 1
+    },
+    {
+      "url": "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+      "score": 84,
+      "errors": 0,
+      "warnings": 5,
+      "notices": 26,
+      "depth": 1
+    },
+    {
+      "url": "https://www.altitudedoors.com/quote",
+      "score": 86,
+      "errors": 0,
+      "warnings": 4,
+      "notices": 28,
+      "depth": 1
+    },
+    {
+      "url": "https://www.altitudedoors.com/warranty",
+      "score": 87,
+      "errors": 0,
+      "warnings": 3,
+      "notices": 26,
+      "depth": 1
+    },
+    {
+      "url": "https://www.altitudedoors.com/privacy-policy",
+      "score": 85,
+      "errors": 0,
+      "warnings": 4,
+      "notices": 27,
+      "depth": 1
+    }
+  ],
+  "discovery": {
+    "source": "sitemap",
+    "sitemapUrl": "https://www.altitudedoors.com/sitemap.xml"
+  },
+  "linkGraph": {
+    "homepageLinks": 14,
+    "depth": {
+      "https://www.altitudedoors.com/": 0,
+      "https://www.altitudedoors.com/products": 1,
+      "https://www.altitudedoors.com/entry-doors": 1,
+      "https://www.altitudedoors.com/frame-system": 1,
+      "https://www.altitudedoors.com/slabs": 1,
+      "https://www.altitudedoors.com/finishes": 1,
+      "https://www.altitudedoors.com/hardware": 1,
+      "https://www.altitudedoors.com/glass": 1,
+      "https://www.altitudedoors.com/quote": 1,
+      "https://www.altitudedoors.com/for-contractors": 1,
+      "https://www.altitudedoors.com/about": 1,
+      "https://www.altitudedoors.com/contact": 1,
+      "https://www.altitudedoors.com/warranty": 1,
+      "https://www.altitudedoors.com/fiberglass-entry-doors-denver": 1,
+      "https://www.altitudedoors.com/privacy-policy": 1
+    },
+    "unreachable": [],
+    "coverage": {
+      "audited": 15,
+      "sitemap": 14,
+      "complete": false
+    }
+  },
+  "checksRun": 310,
+  "checksPassed": 305,
+  "totalTime": 16852,
+  "framework": "Next.js",
+  "issues": [
+    {
+      "code": "SITEMAP_LASTMOD_MISSING",
+      "severity": "notice",
+      "category": "crawlability",
+      "title": "Sitemap missing lastmod dates",
+      "description": "No <lastmod> tags found on any URL entry in the sitemap.",
+      "impact": "Search engines rely on lastmod as a freshness signal to prioritize recrawling changed pages.",
+      "howToFix": "Add a <lastmod> tag (ISO 8601 date) to each <url> entry, reflecting when that page last actually changed.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/sitemap.xml"
+      ]
+    },
+    {
+      "code": "TITLE_TOO_LONG",
+      "severity": "warning",
+      "category": "on-page",
+      "title": "Title tag too long",
+      "description": "Title tag exceeds 60 characters.",
+      "impact": "Title will be truncated in search results.",
+      "howToFix": "Shorten the title to under 60 characters.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com"
+      ],
+      "details": {
+        "title": "Fiberglass Entry Doors & Complete Door Systems | Altitude Doors",
+        "length": 63
+      }
+    },
+    {
+      "code": "OG_TYPE_MISSING",
+      "severity": "notice",
+      "category": "on-page",
+      "title": "Missing Open Graph type",
+      "description": "No og:type meta tag found.",
+      "impact": "Social platforms default to \"website\" type.",
+      "howToFix": "Add <meta property=\"og:type\" content=\"website\"> (or article, product, etc.)",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote",
+        "https://www.altitudedoors.com/warranty",
+        "https://www.altitudedoors.com/privacy-policy"
+      ]
+    },
+    {
+      "code": "META_DESC_TRUNCATED_SERP",
+      "severity": "notice",
+      "category": "on-page",
+      "title": "Meta description will be truncated in SERP",
+      "description": "Meta description exceeds 920 pixels on desktop.",
+      "impact": "Your description may be cut off in search results.",
+      "howToFix": "Shorten description to fit within 920 pixels (approximately 150-160 characters).",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote",
+        "https://www.altitudedoors.com/warranty"
+      ],
+      "details": {
+        "pixelWidth": 1139,
+        "maxPixels": 920,
+        "charLength": 158,
+        "displayPreview": "Premium fiberglass entry doors with fiberglass frames, TruCoat finishes, glass, and hardware. Built in Pueblo, Colorado for ho..."
+      }
+    },
+    {
+      "code": "SOCIAL_PROFILES_NOT_LINKED",
+      "severity": "notice",
+      "category": "social",
+      "title": "No social profile links found",
+      "description": "Page has no links to social media profiles.",
+      "impact": "Missed opportunity for social proof and brand presence.",
+      "howToFix": "Add links to your social media profiles (Facebook, Twitter, LinkedIn, etc.).",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote",
+        "https://www.altitudedoors.com/warranty",
+        "https://www.altitudedoors.com/privacy-policy"
+      ]
+    },
+    {
+      "code": "RENDER_BLOCKING_RESOURCES",
+      "severity": "warning",
+      "category": "performance",
+      "title": "Render-blocking resources detected",
+      "description": "CSS or JavaScript files block initial page render.",
+      "impact": "Delays First Contentful Paint and user perception of speed.",
+      "howToFix": "Inline critical CSS, defer non-critical JS, or use async/defer attributes.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote",
+        "https://www.altitudedoors.com/warranty",
+        "https://www.altitudedoors.com/privacy-policy"
+      ],
+      "details": {
+        "cssFiles": [
+          "/_next/static/immutable/chunks/1wlo9b-hi_vjc.css"
+        ],
+        "jsFiles": [
+          "/_next/static/immutable/chunks/0c0hxoamwjsbw.js"
+        ],
+        "totalCount": 2,
+        "recommendation": "Inline the critical CSS and load the rest with media=\"print\" onload, or preload it; add async or defer to the scripts"
+      }
+    },
+    {
+      "code": "HERO_IMAGE_NOT_PRELOADED",
+      "severity": "notice",
+      "category": "performance",
+      "title": "Hero image not preloaded",
+      "description": "Page has images but none are preloaded for faster LCP.",
+      "impact": "Preloading LCP images can improve Largest Contentful Paint.",
+      "howToFix": "Add <link rel=\"preload\" href=\"hero-image.jpg\" as=\"image\"> for your LCP image.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote",
+        "https://www.altitudedoors.com/warranty",
+        "https://www.altitudedoors.com/privacy-policy"
+      ]
+    },
+    {
+      "code": "NO_ORGANIZATION_SCHEMA",
+      "severity": "notice",
+      "category": "structured-data",
+      "title": "Missing Organization schema",
+      "description": "No Organization structured data found.",
+      "impact": "Missed opportunity to establish organizational identity for E-E-A-T.",
+      "howToFix": "Add Organization schema with name, logo, contact, and social profiles.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote",
+        "https://www.altitudedoors.com/warranty",
+        "https://www.altitudedoors.com/privacy-policy"
+      ]
+    },
+    {
+      "code": "COMMERCIAL_NO_TRUST_BADGES",
+      "severity": "notice",
+      "category": "content",
+      "title": "Commercial content without trust signals",
+      "description": "Product/service page lacks \"As seen in\", certifications, or trust badges.",
+      "impact": "Trust badges and press features build credibility and influence AI recommendations.",
+      "howToFix": "Add \"As seen in [Press]\" logos, certifications, or customer testimonials with ratings.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote",
+        "https://www.altitudedoors.com/privacy-policy"
+      ]
+    },
+    {
+      "code": "NO_MODERN_IMAGE_FORMATS",
+      "severity": "notice",
+      "category": "performance",
+      "title": "Not using modern image formats (WebP/AVIF)",
+      "description": "All 9 images use legacy formats (JPEG/PNG) instead of WebP/AVIF.",
+      "impact": "WebP is 25-35% smaller than JPEG. AVIF is up to 50% smaller.",
+      "howToFix": "Use <picture> element to serve WebP/AVIF with JPEG fallback, or use an image CDN.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote",
+        "https://www.altitudedoors.com/warranty",
+        "https://www.altitudedoors.com/privacy-policy"
+      ],
+      "details": {
+        "legacyCount": 9,
+        "suggestion": "Your CDN (Vercel Image Optimization) likely supports format conversion."
+      }
+    },
+    {
+      "code": "HERO_IMAGE_LAZY",
+      "severity": "notice",
+      "category": "performance",
+      "title": "Above-fold images have lazy loading",
+      "description": "1 hero/above-fold image(s) use loading=\"lazy\" which delays LCP.",
+      "impact": "Lazy loading above-fold images increases Largest Contentful Paint time.",
+      "howToFix": "Remove loading=\"lazy\" from images visible on initial page load.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote",
+        "https://www.altitudedoors.com/warranty",
+        "https://www.altitudedoors.com/privacy-policy"
+      ],
+      "details": {
+        "images": [
+          "/_next/image?url=%2Fproducts%2Fheroes%2Fnav-entry.jpg&w=3840&q=75"
+        ]
+      }
+    },
+    {
+      "code": "NO_SOCIAL_PROOF",
+      "severity": "notice",
+      "category": "content",
+      "title": "No testimonials or reviews found",
+      "description": "Page lacks testimonials, reviews, or other social proof.",
+      "impact": "97% of consumers look at reviews. Testimonials can increase conversions by 34%.",
+      "howToFix": "Add customer testimonials, reviews, ratings, or case studies to build trust.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote",
+        "https://www.altitudedoors.com/warranty",
+        "https://www.altitudedoors.com/privacy-policy"
+      ],
+      "details": {
+        "socialProofScore": 10
+      }
+    },
+    {
+      "code": "NO_ENTITY_SCHEMA",
+      "severity": "warning",
+      "category": "structured-data",
+      "title": "Missing entity schema (Organization/Person/Product)",
+      "description": "No schema markup defining the primary entity on this page.",
+      "impact": "Entity schema helps Google understand what/who this page is about for Knowledge Graph.",
+      "howToFix": "Add Organization, Person, or Product schema with complete properties.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote",
+        "https://www.altitudedoors.com/warranty",
+        "https://www.altitudedoors.com/privacy-policy"
+      ]
+    },
+    {
+      "code": "AI_NO_REPUTABLE_CITATIONS",
+      "severity": "notice",
+      "category": "ai-readiness",
+      "title": "No reputable sources cited",
+      "description": "Content has external links but none to recognized authoritative sources. AI prioritizes content that cites reputable sources.",
+      "impact": "Lower E-E-A-T signals and reduced likelihood of AI citing your content.",
+      "howToFix": "Add citations to reputable sources: academic papers, government sites (.gov), educational institutions (.edu), or established publications.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote",
+        "https://www.altitudedoors.com/warranty",
+        "https://www.altitudedoors.com/privacy-policy"
+      ],
+      "details": {
+        "externalLinks": 5,
+        "reputableLinks": 0,
+        "suggestedSources": [
+          "Academic: scholar.google.com, pubmed.ncbi.nlm.nih.gov",
+          "Government: .gov, who.int, cdc.gov",
+          "Technical: developer.mozilla.org, w3.org"
+        ]
+      }
+    },
+    {
+      "code": "AI_INDIRECT_ANSWERS",
+      "severity": "notice",
+      "category": "ai-readiness",
+      "title": "Questions lack direct, quotable answers",
+      "description": "1 question headings, 0 answered in the paragraph right after. In a 193,507-answer study, 23 percent of the pages assistants cited opened with a direct answer, against 14 percent of pages retrieved but not cited.",
+      "impact": "The assistant quotes the page that answers first and paraphrases the one that builds up to it.",
+      "howToFix": "Start answer paragraphs with a direct 1-2 sentence answer. Avoid filler words like \"Well,\" \"So,\" \"Basically.\" Lead with the answer, then explain.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/warranty"
+      ],
+      "details": {
+        "questionHeadings": 1,
+        "directAnswers": 0,
+        "examples": []
+      }
+    },
+    {
+      "code": "AI_NO_AUTHOR_EXPERTISE",
+      "severity": "notice",
+      "category": "ai-readiness",
+      "title": "No author expertise signals",
+      "description": "No author byline or credentials found. AI values content from identifiable experts.",
+      "impact": "Anonymous content is less trustworthy for AI citation purposes.",
+      "howToFix": "Add author byline with credentials: name, title, years of experience, certifications, or relevant expertise.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote"
+      ]
+    },
+    {
+      "code": "IMAGES_NO_ASPECT_RATIO",
+      "severity": "notice",
+      "category": "performance",
+      "title": "Consider using CSS aspect-ratio for images",
+      "description": "Images have width/height but no CSS aspect-ratio. The aspect-ratio property provides better responsive behavior.",
+      "impact": "Minor - existing dimensions prevent CLS, but aspect-ratio offers better control.",
+      "howToFix": "Add CSS aspect-ratio for responsive images: img { aspect-ratio: 16/9; width: 100%; height: auto; }",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote",
+        "https://www.altitudedoors.com/warranty",
+        "https://www.altitudedoors.com/privacy-policy"
+      ]
+    },
+    {
+      "code": "PAGE_RESOURCES_HIGH",
+      "severity": "warning",
+      "category": "performance",
+      "title": "High number of page resources",
+      "description": "Page requests 78 resources. Consider reducing for better performance.",
+      "impact": "Many HTTP requests increase page load time, especially on mobile networks.",
+      "howToFix": "Bundle CSS/JS files, lazy-load images below the fold, consider critical CSS inlining.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/for-contractors"
+      ],
+      "details": {
+        "total": 78,
+        "breakdown": {
+          "stylesheets": 1,
+          "scripts": 10,
+          "images": 63,
+          "fonts": 0,
+          "iframes": 1,
+          "other": 3
+        }
+      }
+    },
+    {
+      "code": "IMG_NO_DIMENSIONS",
+      "severity": "notice",
+      "category": "images",
+      "title": "Image missing dimensions",
+      "description": "Image lacks width and height attributes.",
+      "impact": "Causes layout shift (CLS) when image loads.",
+      "howToFix": "Add width and height attributes to all images.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote",
+        "https://www.altitudedoors.com/warranty",
+        "https://www.altitudedoors.com/privacy-policy"
+      ],
+      "details": {
+        "count": 6,
+        "images": [
+          "/_next/image?url=%2Fproducts%2Fheroes%2Fnav-entry.jpg&w=3840&q=75",
+          "/_next/image?url=%2Fhome%2Fhero-entry.jpg&w=3840&q=75",
+          "/_next/image?url=%2Fhome%2Fsystem-cross-section.png&w=3840&q=75",
+          "/_next/image?url=%2Fhome%2Ffeature-2.png&w=3840&q=75",
+          "/_next/image?url=%2Fhome%2Ffeature-1.png&w=3840&q=75"
+        ]
+      }
+    },
+    {
+      "code": "OG_IMAGE_TOO_SMALL",
+      "severity": "notice",
+      "category": "on-page",
+      "title": "Open Graph image too small",
+      "description": "Social image is smaller than the recommended 1200x630px: https://www.altitudedoors.com/home/hero-entry.jpg (1024x764).",
+      "impact": "Image may appear low quality on social platforms.",
+      "howToFix": "Use an image at least 1200x630 pixels for optimal display.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/quote"
+      ],
+      "details": {
+        "images": [
+          {
+            "tag": "og:image",
+            "url": "https://www.altitudedoors.com/home/hero-entry.jpg",
+            "width": 1024,
+            "height": 764
+          }
+        ]
+      }
+    },
+    {
+      "code": "OG_IMAGE_WRONG_DIMENSIONS",
+      "severity": "notice",
+      "category": "social",
+      "title": "Open Graph image wrong aspect ratio",
+      "description": "Social image aspect ratio is outside the recommended 1.91:1 range (1.5–2.2): https://www.altitudedoors.com/home/hero-entry.jpg (1024x764, 1.34:1).",
+      "impact": "Image may be cropped awkwardly on social platforms.",
+      "howToFix": "Use an image with 1200x630 pixels (1.91:1 aspect ratio).",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/quote"
+      ],
+      "details": {
+        "images": [
+          {
+            "tag": "og:image",
+            "url": "https://www.altitudedoors.com/home/hero-entry.jpg",
+            "width": 1024,
+            "height": 764,
+            "aspectRatio": 1.34
+          }
+        ]
+      }
+    },
+    {
+      "code": "SLOW_TTFB",
+      "severity": "warning",
+      "category": "performance",
+      "title": "Slow Time to First Byte (TTFB)",
+      "description": "Server response time exceeds 600ms.",
+      "impact": "Delays entire page load and affects Core Web Vitals.",
+      "howToFix": "Optimize server configuration, use caching, consider CDN.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote"
+      ],
+      "details": {
+        "ttfb": "793.8ms"
+      }
+    },
+    {
+      "code": "CSP_MISSING",
+      "severity": "notice",
+      "category": "security",
+      "title": "Missing Content-Security-Policy header",
+      "description": "No Content-Security-Policy (CSP) header found.",
+      "impact": "Site is more vulnerable to XSS and code injection attacks.",
+      "howToFix": "Add a Content-Security-Policy header to control which resources can be loaded.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote",
+        "https://www.altitudedoors.com/warranty",
+        "https://www.altitudedoors.com/privacy-policy"
+      ]
+    },
+    {
+      "code": "X_FRAME_OPTIONS_MISSING",
+      "severity": "notice",
+      "category": "security",
+      "title": "Missing X-Frame-Options header",
+      "description": "No X-Frame-Options header found.",
+      "impact": "Site may be vulnerable to clickjacking attacks.",
+      "howToFix": "Add X-Frame-Options: DENY or SAMEORIGIN header.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote",
+        "https://www.altitudedoors.com/warranty",
+        "https://www.altitudedoors.com/privacy-policy"
+      ]
+    },
+    {
+      "code": "X_CONTENT_TYPE_OPTIONS_MISSING",
+      "severity": "notice",
+      "category": "security",
+      "title": "Missing X-Content-Type-Options header",
+      "description": "No X-Content-Type-Options header found.",
+      "impact": "Browser may MIME-sniff content types, potentially executing malicious files.",
+      "howToFix": "Add X-Content-Type-Options: nosniff header.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote",
+        "https://www.altitudedoors.com/warranty",
+        "https://www.altitudedoors.com/privacy-policy"
+      ]
+    },
+    {
+      "code": "REFERRER_POLICY_MISSING",
+      "severity": "notice",
+      "category": "security",
+      "title": "Missing Referrer-Policy header",
+      "description": "No Referrer-Policy header found.",
+      "impact": "Browser may leak referrer information to third-party sites.",
+      "howToFix": "Add Referrer-Policy: strict-origin-when-cross-origin header.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote",
+        "https://www.altitudedoors.com/warranty",
+        "https://www.altitudedoors.com/privacy-policy"
+      ]
+    },
+    {
+      "code": "PERMISSIONS_POLICY_MISSING",
+      "severity": "notice",
+      "category": "security",
+      "title": "Missing Permissions-Policy header",
+      "description": "No Permissions-Policy (formerly Feature-Policy) header found.",
+      "impact": "Cannot control which browser features your site can use.",
+      "howToFix": "Add Permissions-Policy header to control camera, microphone, geolocation, etc.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote",
+        "https://www.altitudedoors.com/warranty",
+        "https://www.altitudedoors.com/privacy-policy"
+      ]
+    },
+    {
+      "code": "LLMS_TXT_MISSING",
+      "severity": "notice",
+      "category": "ai-readiness",
+      "title": "No llms.txt",
+      "description": "No /llms.txt. It is a convention for coding agents and documentation sites (Lighthouse 13.3 audits it; Anthropic, OpenAI, Stripe, Vercel and Supabase publish one for their docs). No search engine or answer engine reads it: Google says it neither helps nor harms, and in a 137,000-domain study 97 percent of the files received no request in a month.",
+      "impact": "None on search or AI answers. A documentation site gains a curated index for the agents that look for one.",
+      "howToFix": "For a documentation site, publish /llms.txt: an H1 with the project name, a one-line blockquote description, then markdown links with a short description each (the Lighthouse criteria). For a marketing site, ignore this notice.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/llms.txt"
+      ]
+    },
+    {
+      "code": "NO_LAST_MODIFIED",
+      "severity": "notice",
+      "category": "content",
+      "title": "No Last-Modified header",
+      "description": "Server does not send Last-Modified header.",
+      "impact": "Browsers and CDNs cannot efficiently cache content.",
+      "howToFix": "Configure your server to send Last-Modified headers.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote",
+        "https://www.altitudedoors.com/warranty",
+        "https://www.altitudedoors.com/privacy-policy"
+      ]
+    },
+    {
+      "code": "DMARC_MISSING",
+      "severity": "notice",
+      "category": "security",
+      "title": "Missing DMARC record",
+      "description": "No DMARC DNS record found for email authentication.",
+      "impact": "Emails from your domain may be spoofed or marked as spam.",
+      "howToFix": "Add a DMARC record to your DNS: _dmarc.yourdomain.com TXT \"v=DMARC1; p=none\"",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote",
+        "https://www.altitudedoors.com/warranty",
+        "https://www.altitudedoors.com/privacy-policy"
+      ]
+    },
+    {
+      "code": "PLAINTEXT_EMAIL",
+      "severity": "notice",
+      "category": "security",
+      "title": "Email addresses in plain text",
+      "description": "Email addresses found in page HTML without obfuscation.",
+      "impact": "Email addresses can be harvested by spam bots.",
+      "howToFix": "Keep the mailto: link and give it descriptive link text (\"Email us\") instead of the address itself; a contact form is the other option. Obfuscation such as name[at]domain.com breaks the link for readers and screen readers and only belongs where an address must appear as text.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote",
+        "https://www.altitudedoors.com/warranty",
+        "https://www.altitudedoors.com/privacy-policy"
+      ],
+      "details": {
+        "emails": [
+          "nationwide.719-733-8444info@altitudedoors.comProductsEntry"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "code": "INDEXNOW_NOT_IMPLEMENTED",
+      "severity": "notice",
+      "category": "crawlability",
+      "title": "IndexNow not implemented",
+      "description": "Site does not appear to have IndexNow instant indexing set up.",
+      "impact": "Content changes may take longer to appear in Bing, Yandex, and other IndexNow-supporting search engines.",
+      "howToFix": "Create a key at indexnow.org, add the key file to your root directory, and submit URLs via the IndexNow API.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com",
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote",
+        "https://www.altitudedoors.com/warranty",
+        "https://www.altitudedoors.com/privacy-policy"
+      ],
+      "details": {
+        "cmsPlugin": null
+      }
+    },
+    {
+      "code": "OG_IMAGE_MISSING",
+      "severity": "warning",
+      "category": "on-page",
+      "title": "Missing Open Graph image",
+      "description": "No og:image meta tag found.",
+      "impact": "Social shares will not display a preview image.",
+      "howToFix": "Add <meta property=\"og:image\" content=\"https://yoursite.com/image.jpg\">",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote",
+        "https://www.altitudedoors.com/warranty",
+        "https://www.altitudedoors.com/privacy-policy"
+      ]
+    },
+    {
+      "code": "TWITTER_IMAGE_MISSING",
+      "severity": "notice",
+      "category": "on-page",
+      "title": "Missing Twitter Card image",
+      "description": "No twitter:image meta tag found.",
+      "impact": "Twitter shares will not display a preview image.",
+      "howToFix": "Add <meta name=\"twitter:image\" content=\"https://yoursite.com/image.jpg\">",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/warranty",
+        "https://www.altitudedoors.com/privacy-policy"
+      ]
+    },
+    {
+      "code": "COMMERCIAL_NO_FORM",
+      "severity": "notice",
+      "category": "content",
+      "title": "Commercial page without lead capture form",
+      "description": "This commercial page lacks a visible form for lead capture.",
+      "impact": "Forms above the fold significantly increase conversion rates.",
+      "howToFix": "Add a contact form, quote request, or signup form visible without scrolling.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/privacy-policy"
+      ]
+    },
+    {
+      "code": "NO_BREADCRUMBS",
+      "severity": "notice",
+      "category": "on-page",
+      "title": "No breadcrumb navigation detected",
+      "description": "Page lacks breadcrumb navigation for hierarchical context.",
+      "impact": "Breadcrumbs improve UX, help search engines understand site structure, and can appear in SERPs.",
+      "howToFix": "Add breadcrumb navigation with Schema.org BreadcrumbList markup.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver",
+        "https://www.altitudedoors.com/quote",
+        "https://www.altitudedoors.com/warranty",
+        "https://www.altitudedoors.com/privacy-policy"
+      ]
+    },
+    {
+      "code": "NO_INTERACTIVE_TOOLS",
+      "severity": "notice",
+      "category": "content",
+      "title": "Service page lacks interactive tools",
+      "description": "This service/product page has no interactive elements like calculators or configurators.",
+      "impact": "Interactive tools increase dwell time by 2-3x and are powerful link magnets for backlink acquisition.",
+      "howToFix": "Add a relevant calculator (ROI, cost estimator, savings) or product configurator to the page.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/products"
+      ],
+      "details": {
+        "pageType": "service/product",
+        "recommendation": "Consider adding a pricing calculator, ROI estimator, or product configurator"
+      }
+    },
+    {
+      "code": "AI_NO_NUMBERED_STEPS",
+      "severity": "notice",
+      "category": "ai-readiness",
+      "title": "Procedural content without numbered steps",
+      "description": "Your content appears to be a guide or how-to but doesn't use numbered lists. AI prefers numbered lists for step-by-step content.",
+      "impact": "AI may not accurately quote your steps in order, or may skip your content for better-structured alternatives.",
+      "howToFix": "Convert step-by-step instructions to <ol> (ordered list) format with clear, actionable items.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/glass"
+      ]
+    },
+    {
+      "code": "PAGE_RESOURCES_EXCESSIVE",
+      "severity": "error",
+      "category": "performance",
+      "title": "Excessive number of page resources",
+      "description": "Page requests 106 resources. This significantly impacts load time due to connection overhead and browser limits.",
+      "impact": "Too many HTTP requests cause slow page loads, poor Core Web Vitals, and high bounce rates. Each request has DNS, TCP, and TLS overhead.",
+      "howToFix": "Combine CSS/JS files, use image sprites or inline small images, lazy-load non-critical resources, remove unused dependencies.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/products",
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/finishes",
+        "https://www.altitudedoors.com/glass"
+      ],
+      "details": {
+        "total": 106,
+        "breakdown": {
+          "stylesheets": 1,
+          "scripts": 10,
+          "images": 91,
+          "fonts": 0,
+          "iframes": 1,
+          "other": 3
+        },
+        "recommendation": "Aim for under 50 total requests for optimal performance."
+      }
+    },
+    {
+      "code": "META_DESC_TOO_LONG",
+      "severity": "notice",
+      "category": "on-page",
+      "title": "Meta description too long",
+      "description": "Meta description exceeds 160 characters.",
+      "impact": "Description may be truncated in search results.",
+      "howToFix": "Shorten to under 160 characters.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/about"
+      ],
+      "details": {
+        "description": "Altitude manufactures complete fiberglass door systems in Pueblo, Colorado—frames, slabs, finishes, hardware, and glass—built on the belief that fiberglass is the superior material for entry doors.",
+        "length": 197
+      }
+    },
+    {
+      "code": "NO_KEYWORDS_IN_TITLE",
+      "severity": "warning",
+      "category": "on-page",
+      "title": "Top keywords not in title",
+      "description": "Most common page keywords are not present in the title tag.",
+      "impact": "Title may not accurately reflect page content for search engines.",
+      "howToFix": "Include your primary keyword in the title tag.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/for-contractors",
+        "https://www.altitudedoors.com/privacy-policy"
+      ],
+      "details": {
+        "topKeywords": [
+          "view",
+          "one",
+          "matched",
+          "system",
+          "nationwide"
+        ],
+        "title": "why fiberglass entry doors altitude doors",
+        "recommendation": "Consider including \"view\" in your title"
+      }
+    },
+    {
+      "code": "NO_KEYWORDS_IN_H1",
+      "severity": "notice",
+      "category": "on-page",
+      "title": "Top keywords not in H1",
+      "description": "Most common page keywords are not present in the H1 heading.",
+      "impact": "H1 may not signal page topic effectively.",
+      "howToFix": "Include your primary keyword in the H1 heading.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/privacy-policy"
+      ],
+      "details": {
+        "topKeywords": [
+          "view",
+          "one",
+          "matched",
+          "system",
+          "nationwide"
+        ],
+        "h1": "fiberglass",
+        "recommendation": "Consider including \"view\" in your H1"
+      }
+    },
+    {
+      "code": "FIRST_PARA_NO_KEYWORD",
+      "severity": "warning",
+      "category": "on-page",
+      "title": "Primary keyword not in first paragraph",
+      "description": "The target keyword doesn't appear in the opening paragraph.",
+      "impact": "Including keywords early in content signals relevance to search engines.",
+      "howToFix": "Add the primary keyword naturally within the first 100 words of your content.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/about",
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/entry-doors",
+        "https://www.altitudedoors.com/for-contractors"
+      ],
+      "details": {
+        "preview": "Everything we design, cut, assemble, finish, and ship starts from that belief—one complete system built to outlast the opening."
+      }
+    },
+    {
+      "code": "TOFU_AI_OVERVIEW_RISK",
+      "severity": "notice",
+      "category": "content",
+      "title": "Content at risk of AI overview displacement",
+      "description": "This informational content may be answered directly by AI overviews, reducing click-through.",
+      "impact": "Google AI overviews are increasingly answering informational queries directly in SERPs.",
+      "howToFix": "Add unique value: original data, expert opinions, case studies, or interactive tools that AI cannot replicate.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/about"
+      ],
+      "details": {
+        "funnelStage": "tofu",
+        "aiOverviewRisk": "high",
+        "recommendation": "Focus on MOFU/BOFU content or add unique differentiating content"
+      }
+    },
+    {
+      "code": "LOW_ENTITY_CONSISTENCY",
+      "severity": "notice",
+      "category": "content",
+      "title": "Entity name not consistently used",
+      "description": "The primary entity name doesn't appear consistently across title, H1, and content.",
+      "impact": "Consistent entity naming strengthens topical signals for Knowledge Graph.",
+      "howToFix": "Ensure the exact entity name appears in title, H1, and first paragraph.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/about"
+      ],
+      "details": {
+        "entityMentionCount": 2
+      }
+    },
+    {
+      "code": "AI_NO_COMPARISON_TABLE",
+      "severity": "notice",
+      "category": "ai-readiness",
+      "title": "Comparison content without a table",
+      "description": "The page compares things in prose. In a 193,507-answer study of AI assistants, pages with tables had 69 percent higher odds of being cited; a table is also the unit an assistant can quote whole.",
+      "impact": "A comparison in prose gets paraphrased or skipped; one in a table gets quoted.",
+      "howToFix": "Put the comparison in an HTML table with header cells: one row per option, one column per criterion.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/about"
+      ]
+    },
+    {
+      "code": "AI_UNCITED_STATISTICS",
+      "severity": "warning",
+      "category": "ai-readiness",
+      "title": "Statistics without source citations",
+      "description": "Found 1 statistic(s) with no linked source. In the Princeton GEO experiments, adding statistics with sources raised a page's visibility in generated answers by 29 percent and adding quotations by 40 percent, while keyword stuffing lowered it by 9 percent.",
+      "impact": "An uncited number is a claim the assistant cannot verify and will not repeat with attribution.",
+      "howToFix": "Link each statistic to its source and name it in the sentence (\"according to Ahrefs, 2026\"), or drop the number.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/about"
+      ],
+      "details": {
+        "statisticsWithSources": 0,
+        "statisticsWithoutSources": 1,
+        "citedRatio": 0
+      }
+    },
+    {
+      "code": "TITLE_TOO_SHORT",
+      "severity": "warning",
+      "category": "on-page",
+      "title": "Title tag too short",
+      "description": "Title tag is less than 30 characters.",
+      "impact": "Not utilizing the full space available in search results.",
+      "howToFix": "Expand the title to 50-60 characters with relevant keywords.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/contact"
+      ],
+      "details": {
+        "title": "Contact | Altitude Doors",
+        "length": 24
+      }
+    },
+    {
+      "code": "META_DESC_TOO_SHORT",
+      "severity": "notice",
+      "category": "on-page",
+      "title": "Meta description too short",
+      "description": "Meta description is less than 120 characters.",
+      "impact": "Not fully utilizing the snippet space in search results.",
+      "howToFix": "Expand to 150-160 characters with a compelling call-to-action.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/frame-system",
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/privacy-policy"
+      ],
+      "details": {
+        "description": "Contact Altitude Doors in Pueblo, Colorado. We respond to all enquiries within 24 business hours.",
+        "length": 97
+      }
+    },
+    {
+      "code": "TITLE_H1_KEYWORD_MISMATCH",
+      "severity": "warning",
+      "category": "on-page",
+      "title": "Title and H1 target different keywords",
+      "description": "The title tag and H1 heading have no overlapping keywords.",
+      "impact": "Search engines may be confused about the primary topic of the page.",
+      "howToFix": "Align title and H1 to target the same primary keyword or topic.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/contact",
+        "https://www.altitudedoors.com/finishes"
+      ],
+      "details": {
+        "titleKeywords": [
+          "contact",
+          "altitude",
+          "doors"
+        ],
+        "h1Keywords": [
+          "start",
+          "your",
+          "project"
+        ]
+      }
+    },
+    {
+      "code": "H1_MULTIPLE",
+      "severity": "warning",
+      "category": "on-page",
+      "title": "Multiple H1 headings",
+      "description": "Page has more than one H1 tag.",
+      "impact": "Can dilute the topical focus of the page.",
+      "howToFix": "Use only one H1 per page. Use H2-H6 for subheadings.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/slabs"
+      ],
+      "details": {
+        "h1s": [
+          "Fiberglass door slabs.",
+          "Fiberglass door slabs."
+        ],
+        "count": 2
+      }
+    },
+    {
+      "code": "OG_URL_MISSING",
+      "severity": "notice",
+      "category": "on-page",
+      "title": "Missing Open Graph URL",
+      "description": "No og:url meta tag found.",
+      "impact": "Social platforms may use inconsistent URL for shares.",
+      "howToFix": "Add <meta property=\"og:url\" content=\"https://yoursite.com/page\">",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/slabs"
+      ]
+    },
+    {
+      "code": "KEYWORD_STUFFING",
+      "severity": "warning",
+      "category": "content",
+      "title": "Potential keyword stuffing detected",
+      "description": "A keyword appears more than 3% of total word count.",
+      "impact": "May trigger search engine spam filters.",
+      "howToFix": "Write naturally and use keyword variations instead of repetition.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/glass"
+      ],
+      "details": {
+        "keywords": [
+          "slab",
+          "learn",
+          "solid"
+        ],
+        "densities": [
+          {
+            "word": "slab",
+            "density": 6.27
+          },
+          {
+            "word": "learn",
+            "density": 5.3
+          },
+          {
+            "word": "solid",
+            "density": 4.1
+          }
+        ]
+      }
+    },
+    {
+      "code": "INTERNAL_CANNIBALIZATION_SIGNAL",
+      "severity": "warning",
+      "category": "content",
+      "title": "Duplicate H1 tags on page",
+      "description": "Page has 2 H1 tags with duplicates, which can dilute keyword focus.",
+      "impact": "Multiple similar H1s can confuse search engines about page topic.",
+      "howToFix": "Use a single, unique H1 that clearly defines the page topic.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/slabs"
+      ],
+      "details": {
+        "h1s": [
+          "Fiberglass door slabs.",
+          "Fiberglass door slabs."
+        ]
+      }
+    },
+    {
+      "code": "LONG_CONTENT_NO_TOC",
+      "severity": "notice",
+      "category": "content",
+      "title": "Long content lacks table of contents",
+      "description": "Long-form content without navigation aids may cause users to abandon the page.",
+      "impact": "Table of contents improves engagement signals by helping users find relevant sections.",
+      "howToFix": "Add a table of contents with jump links to major sections.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/slabs",
+        "https://www.altitudedoors.com/warranty"
+      ],
+      "details": {
+        "contentSections": 6,
+        "scrollDepth": "deep"
+      }
+    },
+    {
+      "code": "CACHING_NO_VALIDATORS",
+      "severity": "notice",
+      "category": "performance",
+      "title": "Missing cache validators (ETag/Last-Modified)",
+      "description": "Page is missing both ETag and Last-Modified headers. These allow efficient cache validation.",
+      "impact": "Browsers cannot efficiently validate if cached content is still fresh.",
+      "howToFix": "Configure your server to send ETag or Last-Modified headers. Most web servers do this automatically for static files.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/slabs"
+      ]
+    },
+    {
+      "code": "PRELOAD_UNREACHABLE",
+      "severity": "warning",
+      "category": "performance",
+      "title": "Preloaded asset is unreachable",
+      "description": "Preloaded asset is unreachable: /_next/static/immutable/chunks/076-ih53vwh1i.js (The operation was aborted due to timeout).",
+      "impact": "Browsers request every preloaded asset on every page load, wasting bandwidth and causing console errors.",
+      "howToFix": "Update the preload href to a valid deployed asset path or remove the stale <link rel=\"preload\"> tag.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/hardware"
+      ],
+      "details": {
+        "unreachable": [
+          {
+            "href": "/_next/static/immutable/chunks/076-ih53vwh1i.js",
+            "resolvedUrl": "https://www.altitudedoors.com/_next/static/immutable/chunks/076-ih53vwh1i.js",
+            "as": "script",
+            "ok": false,
+            "reason": "The operation was aborted due to timeout"
+          }
+        ]
+      }
+    },
+    {
+      "code": "SLOW_PAGE",
+      "severity": "warning",
+      "category": "performance",
+      "title": "Slow page load time",
+      "description": "Page takes more than 3 seconds to load.",
+      "impact": "High bounce rates and potential ranking penalty.",
+      "howToFix": "Optimize images, enable caching, minimize CSS/JS.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/hardware",
+        "https://www.altitudedoors.com/fiberglass-entry-doors-denver"
+      ],
+      "details": {
+        "loadTime": "7.8s"
+      }
+    },
+    {
+      "code": "AI_NO_LLMS_TXT",
+      "severity": "notice",
+      "category": "ai-readiness",
+      "title": "No llms.txt",
+      "description": "No /llms.txt. It is a convention for coding agents and documentation sites (Lighthouse 13.3 audits it; Anthropic, OpenAI, Stripe, Vercel and Supabase publish one for their docs). No search engine or answer engine reads it: Google says it neither helps nor harms, and in a 137,000-domain study 97 percent of the files received no request in a month.",
+      "impact": "None on search or AI answers. A documentation site gains a curated index for the agents that look for one.",
+      "howToFix": "For a documentation site, publish /llms.txt: an H1 with the project name, a one-line blockquote description, then markdown links with a short description each (the Lighthouse criteria). For a marketing site, ignore this notice. See https://llmstxt.org/.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/llms.txt"
+      ],
+      "details": {
+        "specification": "https://llmstxt.org/",
+        "exampleFormat": "# Site Name\n\n> Brief description of your site\n\n## About\n- [About Us](/about): Learn more about our company\n\n## Products\n- [Product A](/products/a): Description of product A\n- [Product B](/products/b): Description of product B\n\n## Documentation\n- [Docs](/docs): Full documentation"
+      }
+    },
+    {
+      "code": "AI_LOW_STRUCTURE_SCORE",
+      "severity": "notice",
+      "category": "ai-readiness",
+      "title": "Content structure not optimized for AI parsing",
+      "description": "AI structure score: 35/100. Content lacks structured elements that AI can easily parse and quote.",
+      "impact": "Lower likelihood of being cited in AI-generated answers due to poor content structure.",
+      "howToFix": "Give the assistant something to quote whole: a table for data or comparisons, a numbered list for steps, and a short paragraph that answers each question heading.",
+      "affectedUrls": [
+        "https://www.altitudedoors.com/quote"
+      ],
+      "details": {
+        "structureScore": 35,
+        "hasTable": false,
+        "hasOrderedList": false,
+        "hasUnorderedList": false,
+        "hasQAFormat": false
+      }
+    }
+  ],
+  "healthScores": {
+    "overall": 85,
+    "crawlability": 90,
+    "indexability": 100,
+    "onPage": 78,
+    "content": 91,
+    "links": 100,
+    "performance": 48,
+    "security": 65,
+    "aiReadiness": 96,
+    "social": 96,
+    "localSeo": 100,
+    "accessibility": 100
+  },
+  "notes": {
+    "aiReadiness": "AI Readiness measures hygiene on the levers the citation evidence supports: crawler access by bot class, indexability, freshness and answer-first structure. It does not predict citations; no published study shows that any score does."
+  },
+  "aiAnalysis": null,
+  "exitCode": 0
+}

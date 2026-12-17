@@ -2,20 +2,21 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { QuoteForm } from "@/components/forms/QuoteForm";
 import { site } from "@/content/site";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+const meta = pageMetadata({
   title: "Request a Quote",
   description:
     "Tell us about your project and we’ll respond within 24 business hours to discuss your quote. Residential and contractor inquiries welcome.",
-  alternates: {
-    canonical: "/quote",
-  },
-  openGraph: {
-    title: "Request a Quote | Altitude Doors",
-    description:
-      "Tell us about your project and we’ll respond within 24 business hours.",
-    url: "/quote",
-  },
+  path: "/quote",
+});
+
+export const metadata: Metadata = {
+  title: meta.title,
+  description: meta.description,
+  alternates: { canonical: "/quote" },
+  openGraph: meta.openGraph,
+  twitter: meta.twitter,
 };
 
 export default function QuotePage() {

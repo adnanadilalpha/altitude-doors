@@ -4,11 +4,13 @@ import { DoorSystem } from "@/components/home/DoorSystem";
 import { Hero } from "@/components/home/Hero";
 import { Process } from "@/components/home/Process";
 import { TrustBar } from "@/components/home/TrustBar";
+import { defaultOgImage } from "@/lib/seo";
+
+const homeTitle = "Fiberglass Entry Doors & Systems | Altitude Doors";
 
 export const metadata: Metadata = {
   title: {
-    absolute:
-      "Fiberglass Entry Doors & Complete Door Systems | Altitude Doors",
+    absolute: homeTitle,
   },
   description:
     "Premium fiberglass entry doors with fiberglass frames, TruCoat finishes, glass, and hardware. Built in Pueblo, Colorado for homeowners, builders, and dealers.",
@@ -16,18 +18,19 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "Fiberglass Entry Doors & Complete Door Systems | Altitude Doors",
+    type: "website",
+    title: homeTitle,
     description:
       "Premium fiberglass entry doors with fiberglass frames, TruCoat finishes, glass, and hardware. Built in Pueblo, Colorado for homeowners, builders, and dealers.",
     url: "/",
-    images: [
-      {
-        url: "/home/hero-entry.jpg",
-        width: 1024,
-        height: 764,
-        alt: "Black Altitude fiberglass entry door on a wood-and-stone Colorado home",
-      },
-    ],
+    images: [defaultOgImage],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: homeTitle,
+    description:
+      "Premium fiberglass entry doors with fiberglass frames, TruCoat finishes, glass, and hardware. Built in Pueblo, Colorado.",
+    images: [defaultOgImage.url],
   },
 };
 

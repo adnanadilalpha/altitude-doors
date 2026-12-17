@@ -9,7 +9,10 @@ import { Footer } from "@/components/site/Footer";
 import { Header } from "@/components/site/Header";
 import { MobileCtaBar } from "@/components/site/MobileCtaBar";
 import { site } from "@/content/site";
+import { defaultOgImage } from "@/lib/seo";
 import "./globals.css";
+
+const defaultTitle = "Fiberglass Entry Doors & Systems | Altitude Doors";
 
 const barlow = Barlow({
   variable: "--font-barlow",
@@ -28,8 +31,7 @@ const barlowCondensed = Barlow_Condensed({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default:
-      "Fiberglass Entry Doors & Complete Door Systems | Altitude Doors",
+    default: defaultTitle,
     template: "%s | Altitude Doors",
   },
   description:
@@ -46,25 +48,17 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: site.url,
     siteName: site.name,
-    title:
-      "Fiberglass Entry Doors & Complete Door Systems | Altitude Doors",
+    title: defaultTitle,
     description:
       "Premium fiberglass entry doors with complete door systems—fiberglass frames, slabs, TruCoat finishes, glass, and hardware. Built in Pueblo, Colorado.",
-    images: [
-      {
-        url: "/home/hero-entry.jpg",
-        width: 1024,
-        height: 764,
-        alt: "Black Altitude fiberglass entry door on a wood-and-stone Colorado home",
-      },
-    ],
+    images: [defaultOgImage],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Fiberglass Entry Doors & Complete Door Systems | Altitude Doors",
+    title: defaultTitle,
     description:
       "Premium fiberglass entry doors with complete door systems, manufactured in Pueblo, Colorado.",
-    images: ["/home/hero-entry.jpg"],
+    images: [defaultOgImage.url],
   },
   robots: {
     index: true,
@@ -130,6 +124,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           Skip to content
         </a>
         <Header />
+        {/* Route pages own the document <h1>; root layout must not nest another. */}
         <main id="main" className="flex-1">
           {children}
         </main>

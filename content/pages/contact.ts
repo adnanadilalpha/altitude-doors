@@ -12,7 +12,7 @@ export type ContactTopic = (typeof contactTopics)[number];
 
 export const contactPage = {
   slug: "contact",
-  title: "Let’s Start Your Project",
+  title: "Contact Altitude Doors",
   description:
     "Contact Altitude Doors in Pueblo, Colorado. We respond to all enquiries within 24 business hours.",
   eyebrow: "Contact",

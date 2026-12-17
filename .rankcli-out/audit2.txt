@@ -1,0 +1,12 @@
+
+⚠️  Please provide a URL to audit:
+   rankcli audit --url https://your-site.com
+   rankcli audit --dir dist --url https://your-site.com   (a build directory, before deploying)
+
+   Or run `rankcli init` once: the url in rankcli.config.json is used when --url is omitted.
+
+Run "rankcli audit --help" for every option, exit codes, and AI providers.
+
+Tip: Log in to sync results to the web dashboard:
+   rankcli login
+

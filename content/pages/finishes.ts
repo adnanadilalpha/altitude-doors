@@ -45,7 +45,7 @@ export const truCoatColors = [
 
 export const finishesPage: PageContent = {
   slug: "finishes",
-  title: "Premium color. Perfect match.",
+  title: "TruCoat finishes. Perfect match.",
   description:
     "Every Altitude door is finished with TruCoat premium paint developed specifically for fiberglass—perfectly matched across the entire assembly.",
   eyebrow: "Finishes",

@@ -6,29 +6,31 @@ import { AboutMaterialProof } from "@/components/about/AboutMaterialProof";
 import { AboutMission } from "@/components/about/AboutMission";
 import { AboutValues } from "@/components/about/AboutValues";
 import { aboutPage } from "@/content/about";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+const meta = pageMetadata({
   title: aboutPage.meta.title,
   description: aboutPage.meta.description,
-  alternates: {
-    canonical: "/about",
-  },
-  openGraph: {
-    title: `${aboutPage.meta.title} | Altitude Doors`,
-    description: aboutPage.meta.description,
-    url: "/about",
-  },
+  path: "/about",
+});
+
+export const metadata: Metadata = {
+  title: meta.title,
+  description: meta.description,
+  alternates: { canonical: "/about" },
+  openGraph: meta.openGraph,
+  twitter: meta.twitter,
 };
 
 export default function AboutPage() {
   return (
-    <div className="bg-paper">
+    <>
       <AboutHero />
       <AboutMission />
       <AboutMaterialProof />
       <AboutValues />
       <AboutHowWeBuild />
       <AboutAudienceClose />
-    </div>
+    </>
   );
 }

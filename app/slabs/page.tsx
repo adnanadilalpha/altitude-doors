@@ -2,17 +2,20 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { ProductPage } from "@/components/products/ProductPage";
 import { slabsPage } from "@/content/pages";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+const meta = pageMetadata({
   title: "Fiberglass Door Slabs",
   description: slabsPage.description,
-  alternates: {
-    canonical: "/slabs",
-  },
-  openGraph: {
-    title: "Fiberglass Door Slabs | Altitude Doors",
-    description: slabsPage.description,
-  },
+  path: "/slabs",
+});
+
+export const metadata: Metadata = {
+  title: meta.title,
+  description: meta.description,
+  alternates: { canonical: "/slabs" },
+  openGraph: meta.openGraph,
+  twitter: meta.twitter,
 };
 
 type PageProps = {
